@@ -2,9 +2,6 @@ import emailjs from '@emailjs/browser'
 import { Constants } from '/src/hooks/constants.js'
 import { Utils } from '/src/hooks/utils.js'
 
-//guaenassssssssssssssssssssssss
-//guenassssssssssssssssssssssssssssssssss
-//holiiiiiiiiiiiiiiiiiiiiiiiiiii
 export const useApi = () => {
     return {
         validators,
