@@ -15,7 +15,12 @@ $font-family-base:
     BlinkMacSystemFont,
     'Segoe UI',
     sans-serif;
-$headings-font-family: 'Syne', 'Manrope', sans-serif;
+$headings-font-family:
+    'Manrope',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
 
 // Pesos de fuente para jerarquía
 $font-weight-normal: 400;

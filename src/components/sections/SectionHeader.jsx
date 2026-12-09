@@ -17,7 +17,7 @@ function SectionHeader({ section }) {
 
     return (
         <header className={`section-header`}>
-            {parsedTitle.prefix && (
+            {parsedTitle.prefix && !String(parsedTitle.prefix).startsWith('locale:') && (
                 <div className={`section-header-prefix lead-2 mb-2`}>
                     <i className={`fa-solid fa-cubes`} />
                     <span

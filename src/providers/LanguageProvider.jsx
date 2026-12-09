@@ -90,13 +90,14 @@ function LanguageProvider({
         if (!locales) return null
 
         const field = locales[key]
-        if (!field) return null
+        if (field === undefined || field === null) return null
 
         if (Array.isArray(field)) {
             return field.length ? field : null
-        } else {
-            return parseJsonText(field)
         }
+
+        // Allow empty strings (e.g. title_long_prefix: "") instead of falling back to locale:key
+        return parseJsonText(field)
     }
 
     const parseJsonText = (text) => {

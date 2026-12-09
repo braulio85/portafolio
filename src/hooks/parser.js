@@ -28,7 +28,7 @@ export const useParser = () => {
                 : language.getTranslation(titleLocales, 'title_short'),
 
             prefix: isLgOrHigher
-                ? language.getTranslation(titleLocales, 'title_long_prefix')
+                ? language.getTranslation(titleLocales, 'title_long_prefix', '')
                 : null,
 
             navTitle: language.getTranslation(titleLocales, 'title_short_nav'),
