@@ -3,7 +3,6 @@
 /* eslint-disable react/no-children-prop */
 import './Preloader.scss'
 import { useEffect, useState } from 'react'
-import PacMan from '/src/components/widgets/PacMan.jsx'
 import Logo from '/src/components/widgets/Logo.jsx'
 import { useScheduler } from '/src/hooks/scheduler.js'
 import { useUtils } from '/src/hooks/utils.js'
@@ -182,34 +181,21 @@ function PreloaderWindow({
 
     const [didLoadLogo, setDidLoadLogo] = useState(false)
 
-    const [isPacManHidden, setIsPacManHidden] = useState(true)
-
     const hiddenClass = isHiding ? `preloader-window-hidden` : ``
 
     useEffect(() => {
         if (didLoadLogo) setDidLoadAllImages(true)
     }, [didLoadLogo])
 
-    useEffect(() => {
-        if (!showElements) {
-            setIsPacManHidden(true)
-            return
-        }
-
-        scheduler.clearAllWithTag('preloader-pacman')
-        scheduler.schedule(
-            () => {
-                setIsPacManHidden(false)
-            },
-            100,
-            'preloader-pacman'
-        )
-    }, [showElements])
-
     return (
         <div className={`preloader-window ${hiddenClass}`}>
             <div className={`preloader-window-content`}>
-                <PacMan variant={PacMan.ColorVariants.LOADER} hidden={isPacManHidden} />
+                <div
+                    className={`preloader-mark ${showElements ? '' : 'opacity-0'}`}
+                    aria-hidden="true"
+                >
+                    <span />
+                </div>
 
                 <PreloaderWindowInfo
                     title={title}

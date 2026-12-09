@@ -6,5 +6,6 @@ div.layout {
 
 div.layout-content {
     z-index: $z-index-content;
-    padding: var(--default-card-spacing);
+    padding: 0;
+    width: 100%;
 }

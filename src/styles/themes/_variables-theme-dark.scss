@@ -1,93 +1,55 @@
 /**
- * @author Ryan Balieiro
- * @description Dark theme colors.
- *
- * What each color represents:
- * ------------------------------------------
- * $primary: Represents the primary color used throughout the theme.
- * $secondary: Represents the secondary color used for accents. It should be something neutral like gray or a soft white.
- * $dark: Used for dark accents. Some examples where it's used are: the contact form attachment icon and the contact options icon background.
- * $danger: Used for error messages (for example, when you try to submit a contact form with a message less than 4 words).
- * $muted: Used for muted text that should not draw much attention, such as the page title prefix.
- *
- * $base-bg: The background color.
- * $base-bg-light: A lighter version of the background color, only used for the light animation circles.
- * $base-bg-dark: A darker version of the background color, used for the dark animation circles.
- *
- * $texts: The main text color.
- * $texts-inverted: The inverted text color. For example, if your text color is white, this should be black.
- *
- * $base-container-bg: The background color for the sidebar and the main section container.
- * $base-popover-bg: The standard background color for popovers, such as the language picker.
- * $base-boards: The standard background color for containers inside the section, such as timeline items, cards, info list items, etc.
- * $base-info-badges: The base color for badges, such as the date badge in the timeline.
- * $empty: The color used for fillable containers, such as the contact form fields or the progress bar background, for example.
- * $empty-accent: The accent color for empty containers. This one is used for inactive elements on the mobile navigation items.
- *
- * $borders: The default border color. For example, the color of the borders around the navigation sidebar items.
- * $scrollbar-track: The background color of the scrollbar track.
- * $scrollbar-thumb: The color of the scrollbar thumb.
+ * Dark theme — builder / EdTech identity.
+ * Ink navy + refined cherry accent.
  */
 
 @import 'theme-variables-builder';
 
-// Nueva paleta profesional: Azul oscuro + Rojo cherry
-$primary: #f05a6a; // Rojo cherry aclarado para contraste AA sobre fondo oscuro
-$secondary: #1b263b; // Azul acero (cards, contenedores)
-$dark: #0d1b2a; // Azul oscuro profundo (sidebar, headers)
-$danger: #e63946; // Rojo muted (hover, badges)
-$muted: #6b7280; // Gris medio (texto secundario)
+$primary: #ff5a6a;
+$secondary: #121a27;
+$dark: #070d16;
+$danger: #e63946;
+$muted: #8b96a8;
 
-$base-bg: #0d1b2a; // Azul oscuro profundo
-$base-bg-light: #1b263b; // Azul acero
-$base-bg-dark: #0a131f; // Aún más oscuro
+$base-bg: #070d16;
+$base-bg-light: #1a2436;
+$base-bg-dark: #050910;
 
-$texts: #e5e7eb; // Blanco suave
-$texts-inverted: #1c1c1c; // Gris carbón
+$texts: #e8edf5;
+$texts-inverted: #0b1018;
 
-$base-container-bg: #1b263b; // Azul acero para contenedores
-$base-popover-bg: #0d1b2a; // Azul oscuro
-$base-boards: #1b263b; // Azul acero para cards
-$base-info-badges: #0d1b2a; // Azul oscuro para badges
-$empty: #0a131f; // Muy oscuro para inputs
-$empty-accent: #1b263b; // Azul acero
+$base-container-bg: #121a27;
+$base-popover-bg: #0c1320;
+$base-boards: #151e2d;
+$base-info-badges: #0c1320;
+$empty: #0a101a;
+$empty-accent: #1a2436;
 
-$borders: #2d3748; // Borde sutil
-$scrollbar-track: #0d1b2a; // Azul oscuro
-$scrollbar-thumb: #1b263b; // Azul acero
+$borders: #2a3548;
+$scrollbar-track: #070d16;
+$scrollbar-thumb: #1a2436;
 
 :root {
     @include build-theme(
-        // Theme Config...
         /** DARK MODE: **/ true,
-
-        // Base Colors...
         /** PRIMARY: **/ $primary,
         /** SECONDARY: **/ $secondary,
         /** DARK: **/ $dark,
         /** DANGER: **/ $danger,
         /** MUTED: **/ $muted,
-
-        // Main Layout Colors...
         /** BG: **/ $base-bg,
         /** BG CONTRAST: **/ $base-bg-light,
         /** BG CONTRAST DARKEN:**/ $base-bg-dark,
         /** TEXTS: **/ $texts,
         /** TEXTS (INVERTED): **/ $texts-inverted,
-
-        // Nav
         /** NAV MOBILE BG: **/ $empty-accent,
         /** NAV MOBILE: **/ $texts,
         /** NAV MOBILE BORDER: **/ $borders,
-
         /** NAV MOBILE HOVER BG: **/ $empty-accent,
         /** NAV MOBILE HOVER: **/ $primary,
-
         /** NAV MOBILE SELECTED BG: **/ $borders,
         /** NAV MOBILE SELECTED: **/ $primary,
         /** NAV MOBILE SELECTED BORDER: **/ $primary,
-
-        // Main Layout Elements...
         /** SECTION BG: **/ $base-container-bg,
         /** CARD BG: **/ $base-container-bg,
         /** POPUPS BG: **/ $base-popover-bg,
@@ -95,10 +57,14 @@ $scrollbar-thumb: #1b263b; // Azul acero
         /** INFO BADGE BG: **/ $base-info-badges,
         /** INFO BADGE **/ $texts,
         /** EMPTY **/ $empty,
-
-        // Other Colors...
         /** DEFAULT BORDERS: **/ $borders,
         /** SCROLLBAR TRACK: **/ $scrollbar-track,
         /** SCROLLBAR THUMB: **/ $scrollbar-thumb
     );
+
+    --font-display: 'Syne', sans-serif;
+    --font-body: 'Manrope', sans-serif;
+    --atmosphere-glow:
+        radial-gradient(ellipse 80% 50% at 70% -10%, rgba(255, 90, 106, 0.18), transparent 55%),
+        radial-gradient(ellipse 60% 40% at 10% 20%, rgba(61, 139, 253, 0.08), transparent 50%);
 }

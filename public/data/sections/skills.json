@@ -4,14 +4,14 @@
             "en": {
                 "title_short": "Skills",
                 "title_short_nav": "Skills",
-                "title_long_prefix": "Explore",
-                "title_long": "My {{Skill Set}}"
+                "title_long_prefix": "What I",
+                "title_long": "{{build with}}"
             },
             "es": {
                 "title_short": "Habilidades",
                 "title_short_nav": "Habilidades",
-                "title_long_prefix": "Explora",
-                "title_long": "Mi {{stack}} de habilidades"
+                "title_long_prefix": "Con qué",
+                "title_long": "{{construyo}}"
             }
         }
     },
@@ -29,18 +29,18 @@
                 {
                     "id": 1,
                     "img": "",
-                    "faIcon": "fa-solid fa-code-branch",
+                    "faIcon": "fa-solid fa-layer-group",
                     "faIconColors": { "bg": "", "fill": "" },
                     "date": { "year": null, "month": null },
                     "link": { "href": "", "tooltipString": "" },
                     "locales": {
                         "en": {
-                            "title": "Fullstack delivery",
-                            "text": "React + Node/.NET/Java, API design, CI/CD, observability."
+                            "title": "Product platforms",
+                            "text": "EdTech/AI suites, school admin, mail hubs, and multi-service monorepos."
                         },
                         "es": {
-                            "title": "Entrega fullstack",
-                            "text": "React + Node/.NET/Java, diseño de APIs, CI/CD y observabilidad."
+                            "title": "Plataformas de producto",
+                            "text": "Suites EdTech/IA, admin escolar, mail hubs y monorepos multi-servicio."
                         }
                     }
                 },
@@ -53,48 +53,48 @@
                     "link": { "href": "", "tooltipString": "" },
                     "locales": {
                         "en": {
-                            "title": "AI & automation",
-                            "text": "LLM/STT/TTS integration to automate workflows and products."
+                            "title": "AI systems",
+                            "text": "LLM/STT/TTS, rubrics, sandboxes, pgvector signals, n8n human-in-the-loop."
                         },
                         "es": {
-                            "title": "IA y automatización",
-                            "text": "Integración LLM/STT/TTS para automatizar flujos y productos."
+                            "title": "Sistemas de IA",
+                            "text": "LLM/STT/TTS, rúbricas, sandboxes, señales pgvector, n8n con humano en el loop."
                         }
                     }
                 },
                 {
                     "id": 3,
                     "img": "",
-                    "faIcon": "fa-solid fa-person-chalkboard",
+                    "faIcon": "fa-solid fa-cloud",
                     "faIconColors": { "bg": "", "fill": "" },
                     "date": { "year": null, "month": null },
                     "link": { "href": "", "tooltipString": "" },
                     "locales": {
                         "en": {
-                            "title": "Teaching & coaching",
-                            "text": "Curriculum design, Git/clean code coaching, agile habits."
+                            "title": "Edge & hardening",
+                            "text": "Cloudflare Workers, Turnstile, Resend, CSP/security headers, Docker delivery."
                         },
                         "es": {
-                            "title": "Docencia y mentoring",
-                            "text": "Diseño curricular, coaching en Git/clean code, hábitos ágiles."
+                            "title": "Edge y hardening",
+                            "text": "Cloudflare Workers, Turnstile, Resend, CSP/headers, entrega con Docker."
                         }
                     }
                 },
                 {
                     "id": 4,
                     "img": "",
-                    "faIcon": "fa-solid fa-lightbulb",
+                    "faIcon": "fa-solid fa-chalkboard-user",
                     "faIconColors": { "bg": "", "fill": "" },
                     "date": { "year": null, "month": null },
                     "link": { "href": "", "tooltipString": "" },
                     "locales": {
                         "en": {
-                            "title": "Product & UX",
-                            "text": "Front-end polish, accessibility, and iterative delivery with clients."
+                            "title": "Teaching & mentoring",
+                            "text": "Cybersecurity curriculum, AI workshops, and 6to Informática product coaching."
                         },
                         "es": {
-                            "title": "Producto y UX",
-                            "text": "Cuidado de front-end, accesibilidad y entrega iterativa con clientes."
+                            "title": "Docencia y mentoring",
+                            "text": "Currículo de ciberseguridad, workshops de IA y coaching de producto en 6to Informática."
                         }
                     }
                 }
@@ -105,8 +105,8 @@
             "id": 2,
             "component": "ArticleSkills",
             "locales": {
-                "en": { "title": "Frontend & UX" },
-                "es": { "title": "Frontend y UX" }
+                "en": { "title": "Frontend & product UI" },
+                "es": { "title": "Frontend y UI de producto" }
             },
             "settings": {
                 "max_items_per_row": 3,
@@ -124,51 +124,33 @@
                     "date": { "year": 2019, "month": 3 },
                     "percentage": 95,
                     "locales": {
-                        "en": {
-                            "title": "React",
-                            "text": "SPA/MPA, hooks, context, accessibility."
-                        },
+                        "en": { "title": "React", "text": "SPA/PWA, admin panels, product UIs." },
                         "es": {
                             "title": "React",
-                            "text": "SPA/MPA, hooks, context, accesibilidad."
+                            "text": "SPA/PWA, paneles admin, UIs de producto."
                         }
                     }
                 },
                 {
                     "id": 2,
                     "img": "",
-                    "faIcon": "fa-brands fa-react",
-                    "faIconColors": { "bg": "", "fill": "#149eca" },
-                    "date": { "year": 2023, "month": 5 },
-                    "percentage": 80,
+                    "faIcon": "fa-solid fa-n",
+                    "faIconColors": { "bg": "", "fill": "#ffffff" },
+                    "date": { "year": 2024, "month": 8 },
+                    "percentage": 85,
                     "locales": {
                         "en": {
-                            "title": "React Native",
-                            "text": "Mobile UI, navigation, REST/GraphQL APIs."
+                            "title": "Next.js",
+                            "text": "Admin surfaces in KinalSports and product apps."
                         },
                         "es": {
-                            "title": "React Native",
-                            "text": "UI móvil, navegación, APIs REST/GraphQL."
+                            "title": "Next.js",
+                            "text": "Superficies admin en KinalSports y apps de producto."
                         }
                     }
                 },
                 {
                     "id": 3,
-                    "img": "",
-                    "faIcon": "fa-brands fa-angular",
-                    "faIconColors": { "bg": "", "fill": "#DD0031" },
-                    "date": { "year": 2020, "month": 6 },
-                    "percentage": 80,
-                    "locales": {
-                        "en": { "title": "Angular", "text": "TypeScript, RxJS, routing, forms." },
-                        "es": {
-                            "title": "Angular",
-                            "text": "TypeScript, RxJS, routing, formularios."
-                        }
-                    }
-                },
-                {
-                    "id": 4,
                     "img": "",
                     "faIcon": "fa-brands fa-vuejs",
                     "faIconColors": { "bg": "", "fill": "#4FC08D" },
@@ -176,120 +158,66 @@
                     "percentage": 85,
                     "locales": {
                         "en": {
-                            "title": "Vue",
-                            "text": "Composition API, state management, components."
+                            "title": "Vue / Inertia",
+                            "text": "CET school admin and Laravel UIs."
                         },
                         "es": {
-                            "title": "Vue",
-                            "text": "Composition API, gestión de estado, componentes."
+                            "title": "Vue / Inertia",
+                            "text": "Admin escolar CET y UIs Laravel."
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "img": "",
+                    "faIcon": "fa-brands fa-js",
+                    "faIconColors": { "bg": "", "fill": "#3178C6" },
+                    "date": { "year": 2021, "month": 1 },
+                    "percentage": 90,
+                    "locales": {
+                        "en": {
+                            "title": "TypeScript",
+                            "text": "Typed clients, safer product APIs."
+                        },
+                        "es": {
+                            "title": "TypeScript",
+                            "text": "Clientes tipados, APIs de producto más seguras."
                         }
                     }
                 },
                 {
                     "id": 5,
                     "img": "",
-                    "faIcon": "fa-brands fa-figma",
-                    "faIconColors": { "bg": "", "fill": "#F24E1E" },
-                    "date": { "year": 2020, "month": 1 },
+                    "faIcon": "fa-solid fa-mobile-screen",
+                    "faIconColors": { "bg": "", "fill": "#149eca" },
+                    "date": { "year": 2023, "month": 5 },
                     "percentage": 80,
                     "locales": {
                         "en": {
-                            "title": "Figma",
-                            "text": "UI/UX design, prototyping, design systems."
+                            "title": "React Native / mobile",
+                            "text": "Cross-platform delivery and sports clients."
                         },
                         "es": {
-                            "title": "Figma",
-                            "text": "Diseño UI/UX, prototipos, design systems."
+                            "title": "React Native / mobile",
+                            "text": "Entrega multiplataforma y clientes deportivos."
                         }
                     }
                 },
                 {
                     "id": 6,
                     "img": "",
-                    "faIcon": "fa-solid fa-image",
-                    "faIconColors": { "bg": "", "fill": "#31A8FF" },
-                    "date": { "year": 2018, "month": 3 },
-                    "percentage": 80,
-                    "locales": {
-                        "en": {
-                            "title": "Photoshop",
-                            "text": "Photo editing, digital art, visual design."
-                        },
-                        "es": {
-                            "title": "Photoshop",
-                            "text": "Edición de fotos, arte digital, diseño visual."
-                        }
-                    }
-                },
-                {
-                    "id": 7,
-                    "img": "",
-                    "faIcon": "fa-solid fa-pen-fancy",
-                    "faIconColors": { "bg": "", "fill": "#FF9A00" },
-                    "date": { "year": 2018, "month": 3 },
-                    "percentage": 80,
-                    "locales": {
-                        "en": {
-                            "title": "Illustrator",
-                            "text": "Vector graphics, icons, branding design."
-                        },
-                        "es": {
-                            "title": "Illustrator",
-                            "text": "Gráficos vectoriales, iconos, diseño de marca."
-                        }
-                    }
-                },
-                {
-                    "id": 8,
-                    "img": "",
                     "faIcon": "fa-solid fa-wind",
                     "faIconColors": { "bg": "", "fill": "#06B6D4" },
                     "date": { "year": 2022, "month": 6 },
-                    "percentage": 80,
+                    "percentage": 85,
                     "locales": {
                         "en": {
-                            "title": "Tailwind",
-                            "text": "Utility-first CSS, responsive design, themes."
+                            "title": "Tailwind / SCSS",
+                            "text": "Design systems, responsive product UI."
                         },
                         "es": {
-                            "title": "Tailwind",
-                            "text": "CSS utility-first, diseño responsivo, temas."
-                        }
-                    }
-                },
-                {
-                    "id": 9,
-                    "img": "",
-                    "faIcon": "fa-brands fa-bootstrap",
-                    "faIconColors": { "bg": "", "fill": "#7952B3" },
-                    "date": { "year": 2019, "month": 5 },
-                    "percentage": 80,
-                    "locales": {
-                        "en": {
-                            "title": "Bootstrap",
-                            "text": "Grid system, components, responsive frameworks."
-                        },
-                        "es": {
-                            "title": "Bootstrap",
-                            "text": "Sistema de grid, componentes, frameworks responsivos."
-                        }
-                    }
-                },
-                {
-                    "id": 10,
-                    "img": "",
-                    "faIcon": "fa-brands fa-flutter",
-                    "faIconColors": { "bg": "", "fill": "#02569B" },
-                    "date": { "year": 2023, "month": 8 },
-                    "percentage": 75,
-                    "locales": {
-                        "en": {
-                            "title": "Flutter",
-                            "text": "Cross-platform mobile apps, Firebase integration."
-                        },
-                        "es": {
-                            "title": "Flutter",
-                            "text": "Apps móviles multiplataforma, integración Firebase."
+                            "title": "Tailwind / SCSS",
+                            "text": "Design systems, UI de producto responsiva."
                         }
                     }
                 }
@@ -300,8 +228,8 @@
             "id": 3,
             "component": "ArticleSkills",
             "locales": {
-                "en": { "title": "Backend & Cloud" },
-                "es": { "title": "Backend y nube" }
+                "en": { "title": "Backend, edge & platforms" },
+                "es": { "title": "Backend, edge y plataformas" }
             },
             "settings": {
                 "max_items_per_row": 3,
@@ -317,71 +245,92 @@
                     "faIcon": "fa-brands fa-node-js",
                     "faIconColors": { "bg": "", "fill": "#339933" },
                     "date": { "year": 2019, "month": 3 },
-                    "percentage": 90,
+                    "percentage": 93,
                     "locales": {
                         "en": {
-                            "title": "Node.js",
-                            "text": "REST/GraphQL, workers, queues, testing."
+                            "title": "Node / Fastify / NestJS",
+                            "text": "APIs, mail hubs, evaluation services, monorepos."
                         },
                         "es": {
-                            "title": "Node.js",
-                            "text": "REST/GraphQL, workers, colas, testing."
+                            "title": "Node / Fastify / NestJS",
+                            "text": "APIs, mail hubs, servicios de evaluación, monorepos."
                         }
                     }
                 },
                 {
                     "id": 2,
                     "img": "",
-                    "faIcon": "fa-solid fa-repeat",
-                    "faIconColors": { "bg": "", "fill": "#E8A91D" },
-                    "date": { "year": 2020, "month": 8 },
+                    "faIcon": "fa-solid fa-cubes",
+                    "faIconColors": { "bg": "", "fill": "#F69220" },
+                    "date": { "year": 2024, "month": 1 },
                     "percentage": 90,
                     "locales": {
                         "en": {
-                            "title": "CI/CD",
-                            "text": "GitHub Actions, pipelines, testing gates."
+                            "title": "pnpm monorepos",
+                            "text": "Workspaces, polyglot services, shared tooling."
                         },
                         "es": {
-                            "title": "CI/CD",
-                            "text": "GitHub Actions, pipelines, quality gates de testing."
+                            "title": "Monorepos pnpm",
+                            "text": "Workspaces, servicios poliglotas, tooling compartido."
                         }
                     }
                 },
                 {
                     "id": 3,
                     "img": "",
-                    "faIcon": "fa-brands fa-microsoft",
-                    "faIconColors": { "bg": "", "fill": "#5E5E5E" },
-                    "date": { "year": 2019, "month": 10 },
-                    "percentage": 80,
+                    "faIcon": "fa-solid fa-cloud",
+                    "faIconColors": { "bg": "", "fill": "#F6821F" },
+                    "date": { "year": 2025, "month": 1 },
+                    "percentage": 88,
                     "locales": {
-                        "en": { "title": "ASP.NET", "text": "APIs, background services, EF Core." },
+                        "en": {
+                            "title": "Cloudflare Workers",
+                            "text": "Edge APIs, Turnstile, tunnels, hardened contact flows."
+                        },
                         "es": {
-                            "title": "ASP.NET",
-                            "text": "APIs, servicios en segundo plano, EF Core."
+                            "title": "Cloudflare Workers",
+                            "text": "APIs edge, Turnstile, tunnels, flujos de contacto endurecidos."
                         }
                     }
                 },
                 {
                     "id": 4,
                     "img": "",
-                    "faIcon": "fa-brands fa-java",
-                    "faIconColors": { "bg": "", "fill": "#007396" },
-                    "date": { "year": 2020, "month": 2 },
-                    "percentage": 80,
+                    "faIcon": "fa-brands fa-microsoft",
+                    "faIconColors": { "bg": "", "fill": "#512BD4" },
+                    "date": { "year": 2019, "month": 10 },
+                    "percentage": 86,
                     "locales": {
                         "en": {
-                            "title": "Springboot",
-                            "text": "Spring framework, JPA, microservices."
+                            "title": ".NET / C# auth services",
+                            "text": "JWT auth microservice inside KinalSports and API work."
                         },
                         "es": {
-                            "title": "Springboot",
-                            "text": "Framework Spring, JPA, microservicios."
+                            "title": "Servicios auth .NET / C#",
+                            "text": "Microservicio JWT de auth en KinalSports y trabajo de APIs."
                         }
                     }
                 },
                 {
                     "id": 5,
+                    "img": "",
+                    "faIcon": "fa-brands fa-docker",
+                    "faIconColors": { "bg": "", "fill": "#0DB7ED" },
+                    "date": { "year": 2020, "month": 6 },
+                    "percentage": 88,
+                    "locales": {
+                        "en": {
+                            "title": "Docker Compose / CI-CD",
+                            "text": "Multi-service compose, institutional and prod profiles."
+                        },
+                        "es": {
+                            "title": "Docker Compose / CI-CD",
+                            "text": "Compose multi-servicio, perfiles institucionales y prod."
+                        }
+                    }
+                },
+                {
+                    "id": 6,
                     "img": "",
                     "faIcon": "fa-brands fa-laravel",
                     "faIconColors": { "bg": "", "fill": "#FF2D20" },
@@ -389,84 +338,66 @@
                     "percentage": 85,
                     "locales": {
                         "en": {
-                            "title": "Laravel",
-                            "text": "PHP framework, Eloquent ORM, REST APIs."
+                            "title": "Laravel + FEL/DTE",
+                            "text": "School admin with electronic invoicing compliance."
                         },
                         "es": {
-                            "title": "Laravel",
-                            "text": "Framework PHP, Eloquent ORM, APIs REST."
-                        }
-                    }
-                },
-                {
-                    "id": 6,
-                    "img": "",
-                    "faIcon": "fa-brands fa-docker",
-                    "faIconColors": { "bg": "", "fill": "#0DB7ED" },
-                    "date": { "year": 2020, "month": 6 },
-                    "percentage": 80,
-                    "locales": {
-                        "en": {
-                            "title": "Docker",
-                            "text": "Containerized services for cloud and on-prem."
-                        },
-                        "es": {
-                            "title": "Docker",
-                            "text": "Servicios contenerizados para nube y on-prem."
+                            "title": "Laravel + FEL/DTE",
+                            "text": "Admin escolar con cumplimiento de facturación electrónica."
                         }
                     }
                 },
                 {
                     "id": 7,
                     "img": "",
-                    "faIcon": "fa-solid fa-leaf",
+                    "faIcon": "fa-solid fa-database",
                     "faIconColors": { "bg": "", "fill": "#336791" },
                     "date": { "year": 2021, "month": 6 },
-                    "percentage": 80,
+                    "percentage": 86,
                     "locales": {
                         "en": {
-                            "title": "PostgreSQL",
-                            "text": "Relational databases, complex queries, transactions."
+                            "title": "PostgreSQL / Redis / pgvector",
+                            "text": "Relational data, queues/cache, similarity signals."
                         },
                         "es": {
-                            "title": "PostgreSQL",
-                            "text": "Bases de datos relacionales, queries complejas, transacciones."
+                            "title": "PostgreSQL / Redis / pgvector",
+                            "text": "Datos relacionales, colas/caché, señales de similitud."
                         }
                     }
                 },
                 {
                     "id": 8,
                     "img": "",
-                    "faIcon": "fa-solid fa-database",
-                    "faIconColors": { "bg": "", "fill": "#10B981" },
-                    "date": { "year": 2021, "month": 9 },
-                    "percentage": 75,
+                    "faIcon": "fa-solid fa-diagram-project",
+                    "faIconColors": { "bg": "", "fill": "#EA4B71" },
+                    "date": { "year": 2025, "month": 3 },
+                    "percentage": 82,
                     "locales": {
                         "en": {
-                            "title": "MongoDB",
-                            "text": "NoSQL, document stores, aggregation pipelines."
+                            "title": "n8n + contract tests",
+                            "text": "Human-in-the-loop automation and HTTP contract suites."
                         },
                         "es": {
-                            "title": "MongoDB",
-                            "text": "NoSQL, almacenes de documentos, agregaciones."
+                            "title": "n8n + contract tests",
+                            "text": "Automatización con humano en el loop y suites de contrato HTTP."
                         }
                     }
                 },
                 {
                     "id": 9,
                     "img": "",
-                    "faIcon": "fa-solid fa-fire",
-                    "faIconColors": { "bg": "", "fill": "#FFA500" },
-                    "date": { "year": 2022, "month": 4 },
-                    "percentage": 80,
+                    "faIcon": "fa-solid fa-paper-plane",
+                    "faIconColors": { "bg": "", "fill": "#000000" },
+                    "date": { "year": 2025, "month": 6 },
+                    "percentage": 85,
                     "locales": {
                         "en": {
-                            "title": "Firebase",
-                            "text": "Real-time databases, authentication, cloud functions."
+                            "title": "Resend + Turnstile",
+                            "text": "Transactional mail and bot defense at the edge."
                         },
                         "es": {
-                            "title": "Firebase",
-                            "text": "Bases de datos tiempo real, autenticación, funciones cloud."
+                            "title": "Resend + Turnstile",
+                            "text": "Correo transaccional y defensa anti-bots en el edge."
                         }
                     }
                 }
@@ -477,8 +408,8 @@
             "id": 5,
             "component": "ArticleSkills",
             "locales": {
-                "en": { "title": "Programming Languages" },
-                "es": { "title": "Lenguajes de programación" }
+                "en": { "title": "Languages" },
+                "es": { "title": "Lenguajes" }
             },
             "settings": {
                 "max_items_per_row": 3,
@@ -498,144 +429,51 @@
                     "locales": {
                         "en": {
                             "title": "JavaScript",
-                            "text": "ES6+, async/await, DOM manipulation, events."
+                            "text": "Modern ES, async systems, tooling."
                         },
                         "es": {
                             "title": "JavaScript",
-                            "text": "ES6+, async/await, manipulación DOM, eventos."
+                            "text": "ES moderno, sistemas async, tooling."
                         }
                     }
                 },
                 {
                     "id": 2,
                     "img": "",
-                    "faIcon": "fa-brands fa-java",
-                    "faIconColors": { "bg": "", "fill": "#007396" },
-                    "date": { "year": 2020, "month": 2 },
-                    "percentage": 85,
+                    "faIcon": "fa-solid fa-hashtag",
+                    "faIconColors": { "bg": "", "fill": "#512BD4" },
+                    "date": { "year": 2020, "month": 6 },
+                    "percentage": 86,
                     "locales": {
-                        "en": {
-                            "title": "Java",
-                            "text": "OOP, collections, streams, multithreading."
-                        },
-                        "es": {
-                            "title": "Java",
-                            "text": "POO, colecciones, streams, multithreading."
-                        }
+                        "en": { "title": "C#", "text": "Auth microservices and .NET APIs." },
+                        "es": { "title": "C#", "text": "Microservicios de auth y APIs .NET." }
                     }
                 },
                 {
                     "id": 3,
                     "img": "",
-                    "faIcon": "fa-brands fa-square-js",
-                    "faIconColors": { "bg": "", "fill": "#3178C6" },
-                    "date": { "year": 2021, "month": 1 },
-                    "percentage": 85,
+                    "faIcon": "fa-brands fa-java",
+                    "faIconColors": { "bg": "", "fill": "#007396" },
+                    "date": { "year": 2020, "month": 2 },
+                    "percentage": 82,
                     "locales": {
                         "en": {
-                            "title": "TypeScript",
-                            "text": "Type system, interfaces, generics, decorators."
+                            "title": "Java",
+                            "text": "Teaching tracks and service foundations."
                         },
-                        "es": {
-                            "title": "TypeScript",
-                            "text": "Sistema de tipos, interfaces, genéricos, decoradores."
-                        }
+                        "es": { "title": "Java", "text": "Mallas docentes y bases de servicios." }
                     }
                 },
                 {
                     "id": 4,
                     "img": "",
-                    "faIcon": "fa-solid fa-hashtag",
-                    "faIconColors": { "bg": "", "fill": "#239120" },
-                    "date": { "year": 2020, "month": 6 },
-                    "percentage": 85,
-                    "locales": {
-                        "en": { "title": "C#", "text": "LINQ, async/await, OOP, .NET framework." },
-                        "es": { "title": "C#", "text": "LINQ, async/await, POO, framework .NET." }
-                    }
-                },
-                {
-                    "id": 5,
-                    "img": "",
                     "faIcon": "fa-brands fa-php",
                     "faIconColors": { "bg": "", "fill": "#777BB4" },
                     "date": { "year": 2021, "month": 4 },
-                    "percentage": 70,
+                    "percentage": 78,
                     "locales": {
-                        "en": { "title": "PHP", "text": "Server-side logic, Laravel, REST APIs." },
-                        "es": { "title": "PHP", "text": "Lógica servidor, Laravel, APIs REST." }
-                    }
-                }
-            ]
-        },
-
-        {
-            "id": 6,
-            "component": "ArticleSkills",
-            "locales": {
-                "en": { "title": "Leadership & Teaching" },
-                "es": { "title": "Liderazgo y docencia" }
-            },
-            "settings": {
-                "max_items_per_row": 3,
-                "max_rows_collapse_threshold": 6,
-                "order_items_by": "percentage",
-                "order_items_sort": "desc",
-                "round_icons": false
-            },
-            "items": [
-                {
-                    "id": 1,
-                    "img": "",
-                    "faIcon": "fa-solid fa-people-group",
-                    "faIconColors": { "bg": "", "fill": "" },
-                    "date": { "year": 2022, "month": 8 },
-                    "percentage": 90,
-                    "locales": {
-                        "en": {
-                            "title": "Team leadership",
-                            "text": "Mentoring, code reviews, delivery rituals."
-                        },
-                        "es": {
-                            "title": "Liderazgo de equipo",
-                            "text": "Mentoría, code reviews, rituales de entrega."
-                        }
-                    }
-                },
-                {
-                    "id": 2,
-                    "img": "",
-                    "faIcon": "fa-solid fa-chalkboard-user",
-                    "faIconColors": { "bg": "", "fill": "" },
-                    "date": { "year": 2022, "month": 8 },
-                    "percentage": 92,
-                    "locales": {
-                        "en": {
-                            "title": "Curriculum design",
-                            "text": "Programming tracks, OOP, web, Git."
-                        },
-                        "es": {
-                            "title": "Diseño de currículo",
-                            "text": "Planes de estudio: POO, web, Git."
-                        }
-                    }
-                },
-                {
-                    "id": 3,
-                    "img": "",
-                    "faIcon": "fa-solid fa-hands-helping",
-                    "faIconColors": { "bg": "", "fill": "" },
-                    "date": { "year": 2019, "month": 8 },
-                    "percentage": 88,
-                    "locales": {
-                        "en": {
-                            "title": "Customer & sales",
-                            "text": "Client-facing delivery, training sales, service."
-                        },
-                        "es": {
-                            "title": "Clientes y ventas",
-                            "text": "Atención a clientes, ventas de training, servicio."
-                        }
+                        "en": { "title": "PHP", "text": "Laravel institutional apps." },
+                        "es": { "title": "PHP", "text": "Apps institucionales Laravel." }
                     }
                 }
             ]

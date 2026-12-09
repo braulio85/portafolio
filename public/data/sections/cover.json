@@ -2,16 +2,16 @@
     "title": {
         "locales": {
             "en": {
-                "title_short": "Welcome!",
-                "title_short_nav": "About me",
-                "title_long_prefix": "Hello...",
-                "title_long": "I'm {{Braulio Echeverría}}, fullstack developer in Guatemala"
+                "title_short": "About",
+                "title_short_nav": "About",
+                "title_long_prefix": "",
+                "title_long": "Braulio {{Echeverría}}"
             },
             "es": {
-                "title_short": "¡Hola!",
+                "title_short": "Sobre mí",
                 "title_short_nav": "Sobre mí",
-                "title_long_prefix": "Hola...",
-                "title_long": "Soy {{Braulio Echeverría}}, desarrollador fullstack en Guatemala"
+                "title_long_prefix": "",
+                "title_long": "Braulio {{Echeverría}}"
             }
         }
     },
@@ -31,7 +31,7 @@
                     "id": 1,
                     "label": "Guatemala",
                     "link": { "href": "", "tooltipString": "" },
-                    "faIcon": "pi pi-map-marker"
+                    "faIcon": "fa-solid fa-location-dot"
                 },
                 {
                     "id": 2,
@@ -40,7 +40,7 @@
                         "href": "mailto:braulioecheverria@kinal.org.gt",
                         "tooltipString": "email_me"
                     },
-                    "faIcon": "fa-regular fa-envelope"
+                    "faIcon": "fa-solid fa-envelope"
                 },
                 {
                     "id": 3,
@@ -67,8 +67,8 @@
             "id": 2,
             "component": "ArticleText",
             "locales": {
-                "en": { "title": "{{A little bit}} about me..." },
-                "es": { "title": "{{Un poco}} sobre mí..." }
+                "en": { "title": "Software that connects {{technology, education, and people}}" },
+                "es": { "title": "Software que conecta {{tecnología, educación y personas}}" }
             },
             "settings": {
                 "order_items_by": "id",
@@ -82,10 +82,10 @@
                     "faIconColors": { "bg": "", "fill": "" },
                     "locales": {
                         "en": {
-                            "text": "<p>I’m Braulio, a {{fullstack developer}} from Guatemala. I build modern web apps, wire backend/frontend together, and lately I’ve been integrating LLM/STT/TTS to automate workflows for Fundación Kinal and clients.</p><p>I teach programming to keep teams growing with solid fundamentals: Git, clean code, OOP, and agile habits—combining delivery with mentoring so people ship with confidence.</p><p>If you need someone who can ship, teach, and iterate fast, let’s build something great [[together!]]</p>"
+                            "text": "<p>I’m a {{fullstack developer}}, EdTech builder, and educator in Guatemala. I design and ship platforms that blend modern web stacks with AI — LLM, STT, and TTS — so institutions can teach, evaluate, and operate with less friction.</p><p>At Fundación Kinal I build product systems (evaluation, mail, school admin, tutors) and teach the craft behind them: Git, clean architecture, security fundamentals, and shipping in agile teams.</p><p>If you need someone who can [[architect, teach, and deliver]], let’s talk.</p>"
                         },
                         "es": {
-                            "text": "<p>Soy Braulio, {{profesor de programación}} y desarrollador fullstack de Guatemala. Durante los últimos años he estado enseñando desarrollo de software en Fundación Kinal, donde diseño mallas curriculares, mentorizo estudiantes en prácticas de clean code y ayudo a construir sus bases en Git, POO y metodologías ágiles.</p><p>Más allá del aula, desarrollo aplicaciones web modernas y recientemente comencé a integrar tecnologías de IA (LLM/STT/TTS) para automatizar flujos de trabajo tanto en proyectos educativos como de clientes.</p><p>Si buscas a alguien que pueda enseñar, desarrollar y conectar el aprendizaje con la aplicación real, hagamos algo significativo [[juntos!]]</p>"
+                            "text": "<p>Soy {{desarrollador fullstack}}, builder EdTech y docente en Guatemala. Diseño y entrego plataformas que combinan stacks web modernos con IA — LLM, STT y TTS — para que instituciones enseñen, evalúen y operen con menos fricción.</p><p>En Fundación Kinal construyo sistemas de producto (evaluación, correo, administración escolar, tutores) y enseño el oficio detrás: Git, arquitectura limpia, fundamentos de seguridad y entrega en equipos ágiles.</p><p>Si necesitas a alguien que pueda [[arquitectar, enseñar y entregar]], hablemos.</p>"
                         }
                     }
                 }
@@ -94,134 +94,73 @@
 
         {
             "id": 3,
-            "component": "ArticleText",
-            "locales": {
-                "en": { "title": "Fullstack development & {{technical consulting}}" },
-                "es": { "title": "Desarrollo fullstack y {{consultoría técnica}}" }
-            },
-            "settings": {
-                "order_items_by": "id",
-                "order_items_sort": "asc"
-            },
-            "items": [
-                {
-                    "id": 1,
-                    "img": "",
-                    "faIcon": "fa-solid fa-layer-group",
-                    "faIconColors": { "bg": "", "fill": "" },
-                    "locales": {
-                        "en": {
-                            "text": "<p>I partner with teams to design, build, and launch products end-to-end: discovery, architecture, backlog definition, and iterative delivery. On the frontend I work with React/Vite, accessible UI patterns, and design systems; on the backend I usually ship Node/Fastify or Express, REST/GraphQL APIs, queues, and robust logging/observability. Databases I use most: PostgreSQL, Redis, and Firestore when realtime helps.</p><p>I care about performance budgets, Core Web Vitals, and CI/CD hygiene so releases are predictable. I have deployed to Vercel, Fly.io, Azure, and Firebase, always with automated linting/tests. If you need a hands-on fullstack developer in Guatemala who can also collaborate remotely across time zones, I’m ready to join.</p>"
-                        },
-                        "es": {
-                            "text": "<p>Trabajo con equipos para diseñar, construir y lanzar productos de principio a fin: descubrimiento, arquitectura, definición de backlog y entrega iterativa. En frontend uso React/Vite, patrones de UI accesibles y design systems; en backend suelo entregar con Node/Fastify o Express, APIs REST/GraphQL, colas y observabilidad robusta. Bases de datos que más utilizo: PostgreSQL, Redis y Firestore cuando el tiempo real aporta valor.</p><p>Me importan los budgets de rendimiento, Core Web Vitals y la higiene de CI/CD para que los lanzamientos sean predecibles. He desplegado en Vercel, Fly.io, Azure y Firebase, siempre con linting y pruebas automatizadas. Si necesitas un desarrollador fullstack en Guatemala que también pueda colaborar en remoto, estoy listo para sumar.</p>"
-                        }
-                    }
-                },
-                {
-                    "id": 2,
-                    "img": "",
-                    "faIcon": "fa-solid fa-chalkboard-teacher",
-                    "faIconColors": { "bg": "", "fill": "" },
-                    "locales": {
-                        "en": {
-                            "text": "<p>I mentor developers and students on clean code, git flow, testing culture, and pragmatic architecture. At Fundación Kinal I build curricula around JavaScript, Python, databases, and the craft of delivering features in agile teams. I also help startups roll out onboarding plans, pair-programming routines, and documentation practices so velocity stays high without losing quality.</p><p>Recent focus areas: integrating LLMs for support workflows, fine-tuning prompts for chat/voice assistants, and connecting STT/TTS to internal tools. If your team needs someone to teach, facilitate, and keep shipping, I can blend mentoring with hands-on delivery.</p>"
-                        },
-                        "es": {
-                            "text": "<p>Mentorizo a desarrolladores y estudiantes en clean code, git flow, cultura de pruebas y arquitectura pragmática. En Fundación Kinal diseño mallas de JavaScript, Python, bases de datos y el oficio de entregar funcionalidades en equipos ágiles. También apoyo a startups a implementar planes de onboarding, rutinas de pair programming y documentación para mantener la velocidad sin sacrificar calidad.</p><p>Enfoques recientes: integrar LLMs en flujos de soporte, ajustar prompts para asistentes de chat/voz y conectar STT/TTS con herramientas internas. Si tu equipo necesita a alguien que enseñe, facilite y siga entregando, puedo combinar mentoring con delivery práctico.</p>"
-                        }
-                    }
-                }
-            ]
-        },
-
-        {
-            "id": 4,
             "component": "ArticleInfoList",
             "settings": {
                 "order_items_by": "id",
                 "order_items_sort": "asc"
             },
             "locales": {
-                "en": { "title": "Personal {{interests}}" },
-                "es": { "title": "Intereses {{personales}}" }
+                "en": { "title": "Focus {{areas}}" },
+                "es": { "title": "Áreas de {{enfoque}}" }
             },
             "items": [
                 {
                     "id": 1,
-                    "faIcon": "fa-solid fa-code",
+                    "faIcon": "fa-solid fa-graduation-cap",
                     "faIconColors": { "bg": "", "fill": "" },
                     "label": null,
                     "link": { "href": null, "tooltipString": null },
                     "copyToClipboardButton": false,
                     "locales": {
                         "en": {
-                            "title": "{{Programming}}",
-                            "text": "Exploring new technologies and building innovative solutions."
+                            "title": "{{EdTech}} products",
+                            "text": "Evaluation, learning apps, institutional platforms."
                         },
                         "es": {
-                            "title": "{{Programación}}",
-                            "text": "Explorando nuevas tecnologías y construyendo soluciones innovadoras."
+                            "title": "Productos {{EdTech}}",
+                            "text": "Evaluación, apps de aprendizaje, plataformas institucionales."
                         }
                     }
                 },
                 {
                     "id": 2,
-                    "faIcon": "fa-solid fa-brain",
+                    "faIcon": "fa-solid fa-robot",
                     "faIconColors": { "bg": "", "fill": "" },
                     "label": null,
                     "link": { "href": null, "tooltipString": null },
                     "copyToClipboardButton": false,
                     "locales": {
                         "en": {
-                            "title": "{{LLM}} / TTS / STT",
-                            "text": "Experimenting with language models and speech technologies."
+                            "title": "{{AI}} systems",
+                            "text": "LLM orchestration, STT/TTS, human-in-the-loop flows."
                         },
                         "es": {
-                            "title": "{{LLM}} / TTS / STT",
-                            "text": "Experimentando con modelos de lenguaje y tecnologías de voz."
+                            "title": "Sistemas de {{IA}}",
+                            "text": "Orquestación LLM, STT/TTS, flujos con humano en el loop."
                         }
                     }
                 },
                 {
                     "id": 3,
-                    "faIcon": "fa-solid fa-pen-nib",
+                    "faIcon": "fa-solid fa-cloud",
                     "faIconColors": { "bg": "", "fill": "" },
                     "label": null,
                     "link": { "href": null, "tooltipString": null },
                     "copyToClipboardButton": false,
                     "locales": {
                         "en": {
-                            "title": "{{UX}} Design",
-                            "text": "Creating intuitive and engaging user experiences."
+                            "title": "{{Edge}} & security",
+                            "text": "Cloudflare Workers, Turnstile, hardened delivery."
                         },
                         "es": {
-                            "title": "Diseño {{UX}}",
-                            "text": "Creando experiencias de usuario intuitivas y atractivas."
+                            "title": "{{Edge}} y seguridad",
+                            "text": "Cloudflare Workers, Turnstile, entrega endurecida."
                         }
                     }
                 },
                 {
                     "id": 4,
-                    "faIcon": "fa-solid fa-book-open",
-                    "faIconColors": { "bg": "", "fill": "" },
-                    "label": null,
-                    "link": { "href": null, "tooltipString": null },
-                    "copyToClipboardButton": false,
-                    "locales": {
-                        "en": {
-                            "title": "{{Learning}}",
-                            "text": "Constantly acquiring new knowledge and skills."
-                        },
-                        "es": {
-                            "title": "{{Aprendizaje}}",
-                            "text": "Adquiriendo constantemente nuevos conocimientos y habilidades."
-                        }
-                    }
-                },
-                {
-                    "id": 5,
-                    "faIcon": "fa-solid fa-chalkboard-teacher",
+                    "faIcon": "fa-solid fa-chalkboard-user",
                     "faIconColors": { "bg": "", "fill": "" },
                     "label": null,
                     "link": { "href": null, "tooltipString": null },
@@ -229,47 +168,11 @@
                     "locales": {
                         "en": {
                             "title": "{{Teaching}}",
-                            "text": "Sharing knowledge and helping others grow."
+                            "text": "Curriculum design, cybersecurity fundamentals, mentoring."
                         },
                         "es": {
-                            "title": "{{Enseñanza}}",
-                            "text": "Compartiendo conocimientos y ayudando a otros a crecer."
-                        }
-                    }
-                },
-                {
-                    "id": 6,
-                    "faIcon": "fa-solid fa-music",
-                    "faIconColors": { "bg": "", "fill": "" },
-                    "label": null,
-                    "link": { "href": null, "tooltipString": null },
-                    "copyToClipboardButton": false,
-                    "locales": {
-                        "en": {
-                            "title": "{{Music}}",
-                            "text": "Exploring different genres and musical instruments."
-                        },
-                        "es": {
-                            "title": "{{Música}}",
-                            "text": "Explorando diferentes géneros e instrumentos musicales."
-                        }
-                    }
-                },
-                {
-                    "id": 7,
-                    "faIcon": "fa-solid fa-dumbbell",
-                    "faIconColors": { "bg": "", "fill": "" },
-                    "label": null,
-                    "link": { "href": null, "tooltipString": null },
-                    "copyToClipboardButton": false,
-                    "locales": {
-                        "en": {
-                            "title": "{{Sports}}",
-                            "text": "Staying active and maintaining a healthy lifestyle."
-                        },
-                        "es": {
-                            "title": "{{Deportes}}",
-                            "text": "Manteniéndome activo y cuidando un estilo de vida saludable."
+                            "title": "{{Docencia}}",
+                            "text": "Diseño curricular, fundamentos de ciberseguridad, mentoring."
                         }
                     }
                 }

@@ -9,19 +9,13 @@
 $min-contrast-ratio: 1.5 !default;
 
 /** Typography **/
-// Tipografía profesional moderna
 $font-family-base:
-    'Inter',
+    'Manrope',
     -apple-system,
     BlinkMacSystemFont,
     'Segoe UI',
     sans-serif;
-$headings-font-family:
-    'Inter',
-    -apple-system,
-    BlinkMacSystemFont,
-    'Segoe UI',
-    sans-serif;
+$headings-font-family: 'Syne', 'Manrope', sans-serif;
 
 // Pesos de fuente para jerarquía
 $font-weight-normal: 400;
@@ -31,9 +25,9 @@ $font-weight-bold: 700;
 $font-weight-extrabold: 800;
 
 /** Static Colors **/
-$loader-background: #0d1b2a;
-$loader-contrast: #f05a6a;
-$primary: #36ad59;
+$loader-background: #070d16;
+$loader-contrast: #ff5a6a;
+$primary: #ff5a6a;
 
 /** Z-Indexing **/
 $z-index-background: -1;

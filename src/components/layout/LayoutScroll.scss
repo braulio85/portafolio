@@ -1,0 +1,129 @@
+@import '/src/styles/extend.scss';
+
+.layout-scroll {
+    width: 100%;
+}
+
+.layout-scroll__section {
+    padding: 4.5rem 0 3.5rem;
+    border-bottom: 1px solid rgba(42, 53, 72, 0.45);
+}
+
+.layout-scroll__section--hero {
+    min-height: min(92vh, 920px);
+    display: flex;
+    align-items: center;
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+    animation: hero-enter 0.85s ease both;
+}
+
+.layout-scroll__inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+    width: 100%;
+}
+
+.layout-scroll__header {
+    margin-bottom: 2rem;
+}
+
+.layout-scroll__prefix {
+    color: var(--theme-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 0.78rem;
+    margin-bottom: 0.5rem;
+}
+
+.layout-scroll__title {
+    font-family: $headings-font-family;
+    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    margin: 0;
+
+    span {
+        color: var(--theme-primary);
+    }
+}
+
+.layout-scroll__hero {
+    margin-bottom: 2.25rem;
+}
+
+.layout-scroll__eyebrow {
+    color: var(--theme-primary);
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    margin-bottom: 0.85rem;
+}
+
+.layout-scroll__brand {
+    font-family: $headings-font-family;
+    font-size: clamp(2.6rem, 7vw, 4.6rem);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.05;
+    margin: 0 0 1rem;
+
+    span {
+        color: var(--theme-primary);
+    }
+}
+
+.layout-scroll__tagline {
+    max-width: 36rem;
+    color: var(--theme-muted);
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    margin: 0;
+}
+
+.layout-scroll__body {
+    // Keep article components readable in the new shell
+    .section-content,
+    .article {
+        max-width: 100%;
+    }
+}
+
+.reveal-on-scroll {
+    animation: section-reveal 0.7s ease both;
+    animation-delay: var(--reveal-delay, 0ms);
+}
+
+@keyframes hero-enter {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes section-reveal {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@include media-breakpoint-down(md) {
+    .layout-scroll__section {
+        padding: 3.25rem 0 2.5rem;
+    }
+
+    .layout-scroll__section--hero {
+        min-height: auto;
+        padding-top: 1.5rem;
+    }
+}

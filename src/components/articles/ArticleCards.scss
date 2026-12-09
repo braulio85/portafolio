@@ -78,13 +78,13 @@ div.article-cards-item-content {
     }
 
     h6 {
-        color: var(--theme-texts-light);
+        color: var(--theme-texts);
         font-weight: bold;
         margin-bottom: calc(var(--avatar-size) / 10);
     }
 
     &-description {
-        color: var(--theme-texts-light-2);
+        color: var(--theme-texts-light-4);
         flex-grow: 1;
     }
 

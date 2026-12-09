@@ -2,23 +2,23 @@
 <html lang="es">
     <head>
         <meta charset="UTF-8" />
-        <title>Braulio Echeverría | Dev fullstack & profesor en Guatemala</title>
+        <title>Braulio Echeverría | Full Stack · EdTech / AI Builder · Docente</title>
 
         <!-- FavIcon -->
         <link rel="icon" type="image/svg+xml" href="/images/svg/logo.svg" />
         <link rel="alternate" href="https://jbrau.dev/" hreflang="es" />
+        <link rel="alternate" href="https://jbrau.dev/" hreflang="en" />
 
         <!-- Canonical URL -->
         <link rel="canonical" href="https://jbrau.dev/" />
 
-        <!-- Security Headers -->
+        <!-- Security Headers (meta fallback; Firebase Hosting also sends HTTP headers) -->
         <meta http-equiv="X-Content-Type-Options" content="nosniff" />
-        <meta http-equiv="X-XSS-Protection" content="1; mode=block" />
         <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
         <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()" />
         <meta
             http-equiv="Content-Security-Policy"
-            content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://challenges.cloudflare.com https://plausible.io; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://api.emailjs.com https://challenges.cloudflare.com https://admin.ryanbalieiro.com https://plausible.io https://portfolio-contact-ack.braulioecheverria.workers.dev; frame-src https://challenges.cloudflare.com;"
+            content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://challenges.cloudflare.com https://plausible.io; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://api.emailjs.com https://challenges.cloudflare.com https://plausible.io https://portfolio-contact-ack.braulioecheverria.workers.dev; frame-src https://challenges.cloudflare.com;"
         />
 
         <!-- Meta: Configurations -->
@@ -29,28 +29,28 @@
         <!-- Meta: SEO -->
         <meta
             name="description"
-            content="Portafolio de Braulio Echeverría, desarrollador fullstack en Guatemala: proyectos de software, docencia, mentoring tecnológico y colaboraciones remotas."
+            content="Braulio Echeverría — Full Stack Developer, EdTech/AI builder and educator in Guatemala. Platforms for evaluation, learning, institutional systems, and Cloudflare edge delivery."
         />
         <meta
             name="keywords"
-            content="jbrau.dev, Braulio Echeverría, portafolio, desarrollador, Guatemala, tecnología, software, proyectos, mentoring, docencia"
+            content="jbrau.dev, Braulio Echeverría, Full Stack, EdTech, AI, Cloudflare Workers, Guatemala, docencia, portafolio"
         />
         <meta name="robots" content="index, follow" />
         <meta name="googlebot" content="index, follow" />
         <meta name="google" content="notranslate" />
         <meta name="author" content="Braulio Echeverría" />
-        <meta name="theme-color" content="#111111" />
+        <meta name="theme-color" content="#070d16" />
 
         <!-- Open Graph / Facebook -->
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://jbrau.dev/" />
         <meta
             property="og:title"
-            content="Braulio Echeverría | Dev fullstack y mentor en Guatemala"
+            content="Braulio Echeverría | Full Stack · EdTech / AI Builder · Docente"
         />
         <meta
             property="og:description"
-            content="Portafolio de Braulio Echeverría, desarrollador fullstack en Guatemala: proyectos de software, docencia, mentoring tecnológico y colaboraciones remotas."
+            content="Software that connects technology, education, and people. Selected case studies in EdTech, AI systems, and institutional platforms."
         />
         <meta property="og:image" content="https://jbrau.dev/images/pictures/miniatura2-og.webp" />
 
@@ -59,11 +59,11 @@
         <meta property="twitter:url" content="https://jbrau.dev/" />
         <meta
             property="twitter:title"
-            content="Braulio Echeverría | Dev fullstack y mentor en Guatemala"
+            content="Braulio Echeverría | Full Stack · EdTech / AI Builder · Docente"
         />
         <meta
             property="twitter:description"
-            content="Portafolio de Braulio Echeverría, desarrollador fullstack en Guatemala: proyectos de software, docencia, mentoring tecnológico y colaboraciones remotas."
+            content="Software that connects technology, education, and people. Selected case studies in EdTech, AI systems, and institutional platforms."
         />
         <meta
             property="twitter:image"
@@ -79,36 +79,32 @@
                 "alternateName": "jbrau.dev",
                 "url": "https://jbrau.dev/",
                 "image": "https://jbrau.dev/images/pictures/miniatura2-og.webp",
-                "jobTitle": "Desarrollador, Docente, Entusiasta de la tecnología",
-                "description": "Portafolio de Braulio Echeverría, desarrollador fullstack en Guatemala: proyectos de software, docencia, mentoring tecnológico y colaboraciones remotas.",
+                "jobTitle": "Full Stack Developer · EdTech / AI Builder · Educator",
+                "description": "Full Stack developer and educator in Guatemala building EdTech and AI platforms with modern web and Cloudflare edge delivery.",
                 "sameAs": [
                     "https://github.com/Jbraulio85",
-                    "https://linkedin.com/in/braulio-echeverria"
+                    "https://www.linkedin.com/in/josebraulioe"
                 ]
             }
         </script>
-        <!-- SEO: SITEMAP Y ROBOTS -->
-        <!--
-    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
-    -->
 
-        <!-- Fonts: non-blocking load to avoid render-blocking critical path -->
+        <!-- Fonts: Syne (display) + Manrope (UI) -->
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
             rel="preload"
             as="style"
-            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+            href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
         />
         <link
-            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+            href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
             rel="stylesheet"
             media="print"
             onload="this.media = 'all'"
         />
         <noscript>
             <link
-                href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+                href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
                 rel="stylesheet"
             />
         </noscript>
@@ -116,7 +112,7 @@
         <!-- Analytics: Plausible (privacy-friendly) -->
         <script defer data-domain="jbrau.dev" src="https://plausible.io/js/script.js"></script>
     </head>
-    <body style="background-color: #111111">
+    <body style="background-color: #070d16">
         <noscript>
             <img
                 src="https://plausible.io/api/event?no-script=true&domain=jbrau.dev"
@@ -128,7 +124,3 @@
         <script type="module" src="/src/main.jsx"></script>
     </body>
 </html>
-<!-- prueba de evaluación automática -->
-<!-- prueba de evaluación automática, obteniendo solo index -->
-<!-- prueba final de evaluación -->
-<!-- prueba automática de evaluación 2026-09-17 -->

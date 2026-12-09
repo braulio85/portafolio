@@ -4,14 +4,14 @@
             "en": {
                 "title_short": "Experience",
                 "title_short_nav": "Experience",
-                "title_long_prefix": "This is my",
-                "title_long": "Career {{journey}}"
+                "title_long_prefix": "Career",
+                "title_long": "{{Journey}}"
             },
             "es": {
                 "title_short": "Experiencia",
                 "title_short_nav": "Experiencia",
-                "title_long_prefix": "Este es mi",
-                "title_long": "Recorrido {{profesional}}"
+                "title_long_prefix": "Recorrido",
+                "title_long": "{{profesional}}"
             }
         }
     },
@@ -39,26 +39,42 @@
                             "province": "Remote",
                             "country": "Guatemala",
                             "institution": "Fundación Kinal",
-                            "text": "Fullstack developer integrating LLM/STT/TTS into administrative platforms and modernizing legacy systems.",
+                            "text": "Lead builder for EdTech and institutional platforms: AI evaluation suites, conversational tutors, transactional mail, and school admin systems with Cloudflare edge patterns.",
                             "list": [
-                                "Architect and integrate AI-driven features (LLM/STT/TTS)",
-                                "Deliver modern backend/frontend with Java, .NET, React, Node",
-                                "Ship cloud-ready services with Docker and CI/CD"
+                                "Ship AI product surfaces (LLM/STT/TTS, rubrics, sandboxes, n8n orchestration)",
+                                "Lead multi-service platforms (KinalSports monorepo, Mail Hub, CET + FEL/DTE)",
+                                "Harden delivery with Workers, Turnstile, Resend, Docker Compose, and CI/CD"
                             ],
-                            "tags": ["Java", ".NET", "React", "Node.js", "AI", "Docker", "CI/CD"]
+                            "tags": [
+                                "EdTech",
+                                "AI",
+                                "Cloudflare",
+                                "Monorepos",
+                                "NestJS",
+                                ".NET",
+                                "Docker"
+                            ]
                         },
                         "es": {
                             "title": "Desarrollador Sénior (Freelance)",
                             "province": "Remoto",
                             "country": "Guatemala",
                             "institution": "Fundación Kinal",
-                            "text": "Fullstack que integra LLM/STT/TTS en plataformas administrativas y moderniza sistemas legados.",
+                            "text": "Builder principal de plataformas EdTech e institucionales: suites de evaluación con IA, tutores conversacionales, correo transaccional, admin escolar FEL/DTE y monorepos multi-servicio.",
                             "list": [
-                                "Arquitectura e integración de features con IA (LLM/STT/TTS)",
-                                "Entrega backend/frontend moderno con Java, .NET, React, Node",
-                                "Servicios listos para la nube con Docker y CI/CD"
+                                "Entregar superficies de producto con IA (LLM/STT/TTS, rúbricas, sandboxes, orquestación n8n)",
+                                "Liderar plataformas multi-servicio (monorepo KinalSports, Mail Hub, CET + FEL/DTE)",
+                                "Endurecer la entrega con Workers, Turnstile, Resend, Docker Compose y CI/CD"
                             ],
-                            "tags": ["Java", ".NET", "React", "Node.js", "IA", "Docker", "CI/CD"]
+                            "tags": [
+                                "EdTech",
+                                "IA",
+                                "Cloudflare",
+                                "Monorepos",
+                                "NestJS",
+                                ".NET",
+                                "Docker"
+                            ]
                         }
                     }
                 },
@@ -75,26 +91,26 @@
                             "province": "Guatemala",
                             "country": "Guatemala",
                             "institution": "Fundación Kinal",
-                            "text": "Programming instructor for high-school students with project-based learning and team leadership.",
+                            "text": "Programming and cybersecurity instructor focused on project-based learning, curriculum design, and mentoring delivery teams.",
                             "list": [
-                                "Curriculum design for programming tracks (OOP, web, mobile basics)",
-                                "Mentoring student teams and capstone projects",
-                                "Coaching on Git, clean code, and agile practices"
+                                "Design tracks for OOP, web, Git, and cybersecurity fundamentals",
+                                "Coach 6to Informática product work (e.g. KinalSports microservices monorepo)",
+                                "Mentor clean code, agile rituals, and portfolio-quality delivery"
                             ],
-                            "tags": ["Teaching", "OOP", "Git", "Agile"]
+                            "tags": ["Teaching", "Cybersecurity", "6to Informática", "Git", "Agile"]
                         },
                         "es": {
                             "title": "Profesor",
                             "province": "Guatemala",
                             "country": "Guatemala",
                             "institution": "Fundación Kinal",
-                            "text": "Instructor de programación a nivel diversificado con enfoque en proyectos y liderazgo de equipos.",
+                            "text": "Instructor de programación y ciberseguridad con enfoque en aprendizaje por proyectos, diseño curricular y mentoring de equipos de entrega.",
                             "list": [
-                                "Diseño de currículo (POO, web, bases de mobile)",
-                                "Mentoría de equipos y proyectos finales",
-                                "Coaching en Git, clean code y prácticas ágiles"
+                                "Diseñar mallas de POO, web, Git y fundamentos de ciberseguridad",
+                                "Acompañar producto de 6to Informática (p. ej. monorepo microservicios KinalSports)",
+                                "Mentorizar clean code, rituales ágiles y entrega de calidad de portafolio"
                             ],
-                            "tags": ["Docencia", "POO", "Git", "Ágil"]
+                            "tags": ["Docencia", "Ciberseguridad", "6to Informática", "Git", "Ágil"]
                         }
                     }
                 },
@@ -111,10 +127,10 @@
                             "province": "Guatemala",
                             "country": "Guatemala",
                             "institution": "Fundación Kinal",
-                            "text": "Customer support and sales for technology training programs, managing enrollments and catalog updates.",
+                            "text": "Customer support and sales for technology training programs — the foundation for later product and teaching work.",
                             "list": [
-                                "Guided students through enrollment and course selection",
-                                "Sales of technology courses and follow-up",
+                                "Guided enrollments and course selection",
+                                "Sales follow-up for technology programs",
                                 "Catalog administration and reporting"
                             ],
                             "tags": ["Customer Service", "Sales", "Operations"]
@@ -124,69 +140,13 @@
                             "province": "Guatemala",
                             "country": "Guatemala",
                             "institution": "Fundación Kinal",
-                            "text": "Atención al cliente y ventas de programas de tecnología, gestionando inscripciones y catálogo.",
+                            "text": "Atención al cliente y ventas de programas de tecnología — base para el trabajo posterior en producto y docencia.",
                             "list": [
-                                "Orientación a estudiantes en inscripciones y selección de cursos",
-                                "Ventas y seguimiento de cursos de tecnología",
+                                "Orientación en inscripciones y selección de cursos",
+                                "Seguimiento de ventas de programas tecnológicos",
                                 "Administración de catálogo y reportes"
                             ],
                             "tags": ["Atención al cliente", "Ventas", "Operaciones"]
-                        }
-                    }
-                },
-                {
-                    "id": 5,
-                    "img": "",
-                    "faIcon": "fa-solid fa-utensils",
-                    "faIconColors": { "bg": "", "fill": "" },
-                    "dateStart": { "year": 2015, "month": 1 },
-                    "dateEnd": { "year": 2016, "month": 8 },
-                    "locales": {
-                        "en": {
-                            "title": "Waiter",
-                            "province": "Guatemala",
-                            "country": "Guatemala",
-                            "institution": "InterContinental Hotels & Resorts",
-                            "text": "Front-of-house service with focus on hospitality, communication, and customer care.",
-                            "list": [],
-                            "tags": ["Hospitality", "Customer Service"]
-                        },
-                        "es": {
-                            "title": "Mesero",
-                            "province": "Guatemala",
-                            "country": "Guatemala",
-                            "institution": "InterContinental Hotels & Resorts",
-                            "text": "Servicio al cliente en sala con enfoque en hospitalidad, comunicación y atención.",
-                            "list": [],
-                            "tags": ["Hospitalidad", "Atención al cliente"]
-                        }
-                    }
-                },
-                {
-                    "id": 6,
-                    "img": "",
-                    "faIcon": "fa-solid fa-mug-saucer",
-                    "faIconColors": { "bg": "", "fill": "" },
-                    "dateStart": { "year": 2011, "month": 1 },
-                    "dateEnd": { "year": 2014, "month": 12 },
-                    "locales": {
-                        "en": {
-                            "title": "Barista",
-                            "province": "Guatemala",
-                            "country": "Guatemala",
-                            "institution": "Corporación Camino Real",
-                            "text": "Prepared beverages and delivered customer service in high-volume environments.",
-                            "list": [],
-                            "tags": ["Customer Service", "Teamwork"]
-                        },
-                        "es": {
-                            "title": "Barista",
-                            "province": "Guatemala",
-                            "country": "Guatemala",
-                            "institution": "Corporación Camino Real",
-                            "text": "Preparación de bebidas y servicio al cliente en ambientes de alto volumen.",
-                            "list": [],
-                            "tags": ["Atención al cliente", "Trabajo en equipo"]
                         }
                     }
                 }

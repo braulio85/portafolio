@@ -4,9 +4,9 @@ import { useData } from '/src/providers/DataProvider.jsx'
 import { useLanguage } from '/src/providers/LanguageProvider.jsx'
 import { useLocation } from '/src/providers/LocationProvider.jsx'
 import { useNavigation } from '/src/providers/NavigationProvider.jsx'
-import LayoutNavigation from '/src/components/layout/LayoutNavigation.jsx'
 import LayoutImageCache from '/src/components/layout/LayoutImageCache.jsx'
-import LayoutSlideshow from '/src/components/layout/LayoutSlideshow.jsx'
+import LayoutScroll from '/src/components/layout/LayoutScroll.jsx'
+import NavSticky from '/src/components/nav/NavSticky.jsx'
 
 function Portfolio() {
     const data = useData()
@@ -14,16 +14,15 @@ function Portfolio() {
     const location = useLocation()
     const navigation = useNavigation()
 
-    // Update document title based on current section
     useEffect(() => {
         if (navigation?.targetSection) {
             const sectionTitle = language?.getTranslation(
                 navigation.targetSection.data?.title?.locales,
                 'title_short_nav'
             )
-            document.title = `braudev | ${sectionTitle}`
+            document.title = `Braulio Echeverría | ${sectionTitle}`
         } else {
-            document.title = 'braudev'
+            document.title = 'Braulio Echeverría | Full Stack · EdTech / AI Builder · Docente'
         }
     }, [navigation?.targetSection, language])
 
@@ -35,29 +34,14 @@ function Portfolio() {
     const profile = data.getProfile()
     const settings = data.getSettings()
     const sections = data.getSections()
-
     const backgroundStyle = settings.templateSettings.backgroundStyle
-
-    const currentSection = navigation.targetSection
-    const previousSection = navigation.previousSection
     const sectionLinks = navigation.sectionLinks
-    const categoryLinks = navigation.categoryLinks
 
     return (
         <Layout id={'react-portfolio'} backgroundStyle={backgroundStyle}>
             <LayoutImageCache profile={profile} settings={settings} sections={sections} />
-
-            <LayoutNavigation
-                profile={profile}
-                sectionLinks={sectionLinks}
-                categoryLinks={categoryLinks}
-            >
-                <LayoutSlideshow
-                    sections={sections}
-                    currentSection={currentSection}
-                    previousSection={previousSection}
-                />
-            </LayoutNavigation>
+            <NavSticky profile={profile} sectionLinks={sectionLinks} />
+            <LayoutScroll sections={sections} profile={profile} />
         </Layout>
     )
 }

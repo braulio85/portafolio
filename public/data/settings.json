@@ -3,13 +3,13 @@
         "debugMode": false,
         "fakeEmailRequests": false,
         "stayOnThePreloaderScreen": false,
-        "version": "2.0.3"
+        "version": "3.0.0"
     },
 
     "preloaderSettings": {
         "enabled": true,
         "title": "Braulio <strong>Echeverría</strong>",
-        "subtitle": "Full Stack Developer",
+        "subtitle": "Full Stack · Builder · Docente",
         "logoOffset": {
             "right": 14,
             "top": 2,
@@ -18,11 +18,11 @@
     },
 
     "templateSettings": {
-        "animatedCursorEnabled": true,
-        "backgroundStyle": "animated",
+        "animatedCursorEnabled": false,
+        "backgroundStyle": "plain",
         "defaultLanguageId": "es",
         "defaultThemeId": "dark",
-        "fullscreenEnabled": true,
+        "fullscreenEnabled": false,
         "showSpinnerOnThemeChange": false
     },
 

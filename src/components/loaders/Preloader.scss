@@ -31,6 +31,26 @@ div.preloader-window-content {
     user-select: none;
 }
 
+.preloader-mark {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 90, 106, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 8px;
+    transition: opacity 0.3s ease;
+
+    span {
+        width: 18px;
+        height: 18px;
+        border-radius: 5px;
+        background: $loader-contrast;
+        box-shadow: 0 0 24px rgba(255, 90, 106, 0.55);
+    }
+}
+
 div.preloader-window-info {
     margin-top: 12px;
     transition:
@@ -54,7 +74,7 @@ div.preloader-window-info-title {
 div.preloader-window-info-developer {
     margin-top: 24px;
     text-align: center;
-    color: #f05a6a; // WCAG AA on #0d1b2a (~5.3:1)
+    color: #ff5a6a;
     opacity: 1;
     line-height: 1.4;
 }

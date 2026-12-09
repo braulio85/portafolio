@@ -2,20 +2,19 @@
     "title": {
         "locales": {
             "en": {
-                "title_short": "Portfolio",
-                "title_short_nav": "Portfolio",
-                "title_long_prefix": "Take a look at",
-                "title_long": "My {{Portfolio}}"
+                "title_short": "Work",
+                "title_short_nav": "Work",
+                "title_long_prefix": "Selected",
+                "title_long": "{{Case studies}}"
             },
             "es": {
-                "title_short": "Portafolio",
-                "title_short_nav": "Portafolio",
-                "title_long_prefix": "Explora",
-                "title_long": "Mi {{Portafolio}}"
+                "title_short": "Trabajo",
+                "title_short_nav": "Trabajo",
+                "title_long_prefix": "Casos",
+                "title_long": "{{seleccionados}}"
             }
         }
     },
-
     "articles": [
         {
             "id": 1,
@@ -23,60 +22,109 @@
             "locales": {
                 "en": {
                     "category_all": "All",
-                    "category_apps": "Apps",
-                    "category_web": "Web",
-                    "category_utilities": "Utilities"
+                    "category_products": "Products",
+                    "category_platforms": "Platforms",
+                    "category_teaching": "Teaching",
+                    "category_opensource": "Open Source"
                 },
                 "es": {
                     "category_all": "Todo",
-                    "category_apps": "Apps",
-                    "category_web": "Web",
-                    "category_utilities": "Utilidades"
+                    "category_products": "Productos",
+                    "category_platforms": "Plataformas",
+                    "category_teaching": "Docencia",
+                    "category_opensource": "Open Source"
                 }
             },
             "settings": {
-                "categorize_by": ["category_apps", "category_web", "category_utilities"],
+                "categorize_by": [
+                    "category_products",
+                    "category_platforms",
+                    "category_teaching",
+                    "category_opensource"
+                ],
                 "order_items_by": "id",
                 "order_items_sort": "asc"
             },
             "items": [
                 {
                     "id": 1,
-                    "categoryId": "category_utilities",
-                    "faIcon": "fa-solid fa-shield-halved",
-                    "faIconColors": { "bg": "#68217A", "fill": "#ffffff" },
+                    "categoryId": "category_products",
+                    "img": "images/portfolio/cover-echovate.svg",
+                    "faIcon": "fa-solid fa-microscope",
+                    "faIconColors": { "bg": "#ff5a6a", "fill": "#070d16" },
                     "preview": {
-                        "links": [
-                            {
-                                "href": "https://github.com/Jbraulio85/auth_service",
-                                "tooltipString": "see_on_github",
-                                "faIcon": "fa-brands fa-github"
-                            }
-                        ],
+                        "links": [],
                         "screenshots": [],
                         "screenshotsAspectRatio": "16:9",
                         "youtubeVideo": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "Authentication Service",
-                            "text": "Enterprise-grade authentication API built with <b>C#</b> and <b>ASP.NET</b>. Provides secure token-based authentication, JWT validation, and user management with EF Core."
+                            "title": "ECHOVATE",
+                            "text": "<b>Problem:</b> academic code and document evaluation at scale without losing human judgment.<br/><b>Approach:</b> AI evaluation suite with sandboxed runners, pgvector plagiarism signals, OAuth, rubric engines, and human-in-the-loop review (Criterio + n8n).<br/><b>Stack:</b> Node/Fastify monorepo, React, PostgreSQL, Redis, Docker.<br/><b>Outcome:</b> institutional product line for automated + assisted academic assessment."
                         },
                         "es": {
-                            "title": "Servicio de Autenticación",
-                            "text": "API de autenticación de nivel empresarial construida con <b>C#</b> y <b>ASP.NET</b>. Proporciona autenticación segura basada en tokens y gestión de usuarios."
+                            "title": "ECHOVATE",
+                            "text": "<b>Problema:</b> evaluar código y documentos académicos a escala sin perder criterio humano.<br/><b>Enfoque:</b> suite de evaluación con IA, runners en sandbox, señales de plagio con pgvector, OAuth, rúbricas y revisión humana (Criterio + n8n).<br/><b>Stack:</b> monorepo Node/Fastify, React, PostgreSQL, Redis, Docker.<br/><b>Resultado:</b> línea de producto institucional para evaluación académica asistida."
                         }
                     }
                 },
                 {
                     "id": 2,
-                    "categoryId": "category_utilities",
-                    "faIcon": "fa-solid fa-leaf",
-                    "faIconColors": { "bg": "#6DB33F", "fill": "#ffffff" },
+                    "categoryId": "category_products",
+                    "img": "images/portfolio/cover-kiara-english.svg",
+                    "faIcon": "fa-solid fa-language",
+                    "faIconColors": { "bg": "#3d8bfd", "fill": "#070d16" },
+                    "preview": {
+                        "links": [],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "16:9",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Kiara English App",
+                            "text": "<b>Problem:</b> learners need guided English practice with real conversational feedback.<br/><b>Approach:</b> PWA learning product with AI agents, TTS, progress flows, and mobile-first UX.<br/><b>Stack:</b> React/PWA, AI agents, speech pipelines.<br/><b>Outcome:</b> ongoing product for practice loops that feel like a tutor, not a worksheet."
+                        },
+                        "es": {
+                            "title": "Kiara English App",
+                            "text": "<b>Problema:</b> practicar inglés con guía y feedback conversacional real.<br/><b>Enfoque:</b> PWA de aprendizaje con agentes de IA, TTS, flujos de progreso y UX mobile-first.<br/><b>Stack:</b> React/PWA, agentes AI, pipelines de voz.<br/><b>Resultado:</b> producto en evolución para ciclos de práctica con sensación de tutor."
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "categoryId": "category_products",
+                    "img": "images/portfolio/cover-kiara.svg",
+                    "faIcon": "fa-solid fa-comments",
+                    "faIconColors": { "bg": "#a78bfa", "fill": "#070d16" },
+                    "preview": {
+                        "links": [],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "16:9",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "KIARA — Institutional AI Tutor",
+                            "text": "<b>Problem:</b> students and staff need a trusted institutional assistant beyond generic chatbots.<br/><b>Approach:</b> custom tutor with conversation mode, Whisper STT, Kokoro TTS, and policy-aware prompts for Fundación Kinal.<br/><b>Stack:</b> LLM orchestration, STT/TTS, internal APIs.<br/><b>Outcome:</b> private institutional AI surface aligned to teaching and operations. <i>(Private repo)</i>"
+                        },
+                        "es": {
+                            "title": "KIARA — Tutor IA institucional",
+                            "text": "<b>Problema:</b> estudiantes y staff necesitan un asistente institucional confiable, no un chatbot genérico.<br/><b>Enfoque:</b> tutor propio con modo conversación, Whisper STT, Kokoro TTS y prompts alineados a políticas de Fundación Kinal.<br/><b>Stack:</b> orquestación LLM, STT/TTS, APIs internas.<br/><b>Resultado:</b> superficie de IA institucional privada para docencia y operaciones. <i>(Repo privado)</i>"
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "categoryId": "category_platforms",
+                    "img": "images/portfolio/cover-kinal-sports.svg",
+                    "faIcon": "fa-solid fa-futbol",
+                    "faIconColors": { "bg": "#22c55e", "fill": "#070d16" },
                     "preview": {
                         "links": [
                             {
-                                "href": "https://github.com/Jbraulio85/Spring_ApiRest_IN5BM",
+                                "href": "https://github.com/6toInformatica/mono_repo_kinalSports",
                                 "tooltipString": "see_on_github",
                                 "faIcon": "fa-brands fa-github"
                             }
@@ -87,18 +135,140 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "Spring REST API",
-                            "text": "RESTful API built with <b>Spring Boot</b> and <b>Java</b>. Features microservices architecture, JPA entity mapping, complex business logic, and comprehensive error handling."
+                            "title": "KinalSports",
+                            "text": "<b>Problem:</b> sports complexes need one platform for courts, teams, tournaments, and admin ops.<br/><b>Approach:</b> polyglot monorepo with microservices, a dedicated .NET authentication service, dual admin panels (React + Next.js), user clients, Docker Compose, and HTTP contract tests — under org <b>6toInformatica</b>.<br/><b>Stack:</b> Node.js, .NET auth, Next.js, React, pnpm workspaces, Docker.<br/><b>Outcome:</b> teaching-grade architecture that ships as a real multi-service sports platform."
                         },
                         "es": {
-                            "title": "API REST Spring",
-                            "text": "API RESTful construida con <b>Spring Boot</b> y <b>Java</b>. Incluye arquitectura de microservicios, mapeo de entidades JPA y manejo completo de errores."
+                            "title": "KinalSports",
+                            "text": "<b>Problema:</b> los complejos deportivos necesitan una plataforma para canchas, equipos, torneos y operación admin.<br/><b>Enfoque:</b> monorepo poliglota con microservicios, servicio de autenticación .NET, paneles admin (React + Next.js), clientes de usuario, Docker Compose y pruebas de contrato HTTP — en la org <b>6toInformatica</b>.<br/><b>Stack:</b> Node.js, auth .NET, Next.js, React, pnpm workspaces, Docker.<br/><b>Resultado:</b> arquitectura formativa que funciona como plataforma deportiva multi-servicio real."
                         }
                     }
                 },
                 {
-                    "id": 3,
-                    "categoryId": "category_web",
+                    "id": 5,
+                    "categoryId": "category_platforms",
+                    "img": "images/portfolio/cover-mail-hub.svg",
+                    "faIcon": "fa-solid fa-envelope-open-text",
+                    "faIconColors": { "bg": "#34d399", "fill": "#070d16" },
+                    "preview": {
+                        "links": [],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "16:9",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Kinal Mail Hub",
+                            "text": "<b>Problem:</b> institutional transactional email scattered across tools without control or observability.<br/><b>Approach:</b> centralized mail platform with templates, SMTP delivery, admin UI, and Dockerized services.<br/><b>Stack:</b> NestJS, React, Docker, SMTP.<br/><b>Outcome:</b> single hub for reliable institutional messaging. <i>(Private / internal)</i>"
+                        },
+                        "es": {
+                            "title": "Kinal Mail Hub",
+                            "text": "<b>Problema:</b> correo transaccional institucional disperso, sin control ni observabilidad.<br/><b>Enfoque:</b> plataforma centralizada con plantillas, entrega SMTP, admin UI y servicios dockerizados.<br/><b>Stack:</b> NestJS, React, Docker, SMTP.<br/><b>Resultado:</b> hub único para mensajería institucional confiable. <i>(Privado / interno)</i>"
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "categoryId": "category_platforms",
+                    "img": "images/portfolio/cover-cet.svg",
+                    "faIcon": "fa-solid fa-building-columns",
+                    "faIconColors": { "bg": "#fbbf24", "fill": "#070d16" },
+                    "preview": {
+                        "links": [],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "16:9",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "CET School Admin + FEL/DTE",
+                            "text": "<b>Problem:</b> school operations and electronic invoicing need one administrative system, not separate tools.<br/><b>Approach:</b> Laravel/Inertia/Vue school admin (grades, enrollments, donations, reports) with FEEL/INFILE DTE certification for receipts and invoices inside the same product surface.<br/><b>Stack:</b> Laravel, Inertia, Vue, DTE/FEL APIs.<br/><b>Outcome:</b> production institutional system for academic ops and fiscal compliance. <i>(Private)</i>"
+                        },
+                        "es": {
+                            "title": "CET Admin Escolar + FEL/DTE",
+                            "text": "<b>Problema:</b> operación escolar y facturación electrónica deben vivir en un solo sistema admin.<br/><b>Enfoque:</b> admin escolar Laravel/Inertia/Vue (notas, inscripciones, donaciones, reportes) con certificación FEEL/INFILE DTE de recibos y facturas en la misma superficie de producto.<br/><b>Stack:</b> Laravel, Inertia, Vue, APIs DTE/FEL.<br/><b>Resultado:</b> sistema institucional en producción para ops académicas y cumplimiento fiscal. <i>(Privado)</i>"
+                        }
+                    }
+                },
+                {
+                    "id": 7,
+                    "categoryId": "category_platforms",
+                    "img": "images/portfolio/cover-nexo.svg",
+                    "faIcon": "fa-solid fa-diagram-project",
+                    "faIconColors": { "bg": "#fb7185", "fill": "#070d16" },
+                    "preview": {
+                        "links": [],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "16:9",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Echovate Nexo",
+                            "text": "<b>Problem:</b> academic and product teams need a shared project surface for Scrum/Kanban work.<br/><b>Approach:</b> project platform for planning, boards, and delivery visibility under the Echovate ecosystem (`nexo.jbrau.dev`).<br/><b>Stack:</b> modern web stack, product architecture, Cloudflare-facing domains.<br/><b>Outcome:</b> operational hub that connects evaluation products with team execution."
+                        },
+                        "es": {
+                            "title": "Echovate Nexo",
+                            "text": "<b>Problema:</b> equipos académicos y de producto necesitan una superficie compartida Scrum/Kanban.<br/><b>Enfoque:</b> plataforma de proyectos para planificación, tableros y visibilidad de entrega en el ecosistema Echovate (`nexo.jbrau.dev`).<br/><b>Stack:</b> web moderna, arquitectura de producto, dominios en Cloudflare.<br/><b>Resultado:</b> hub operativo que conecta productos de evaluación con ejecución de equipos."
+                        }
+                    }
+                },
+                {
+                    "id": 8,
+                    "categoryId": "category_teaching",
+                    "img": "images/portfolio/cover-cyber.svg",
+                    "faIcon": "fa-solid fa-shield-halved",
+                    "faIconColors": { "bg": "#38bdf8", "fill": "#070d16" },
+                    "preview": {
+                        "links": [],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "16:9",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Fundamentos de Ciberseguridad",
+                            "text": "<b>Problem:</b> students need a practical security curriculum, not slide-only theory.<br/><b>Approach:</b> modular course design covering threat models, hardening habits, and hands-on labs tied to real delivery.<br/><b>Stack:</b> curriculum systems, labs, mentoring workflows.<br/><b>Outcome:</b> teachable productized modules used in Fundación Kinal programs."
+                        },
+                        "es": {
+                            "title": "Fundamentos de Ciberseguridad",
+                            "text": "<b>Problema:</b> los estudiantes necesitan un currículo de seguridad práctico, no solo teoría en slides.<br/><b>Enfoque:</b> diseño modular con modelos de amenaza, hábitos de hardening y labs ligados a entrega real.<br/><b>Stack:</b> sistemas curriculares, labs, flujos de mentoring.<br/><b>Resultado:</b> módulos productizados usados en programas de Fundación Kinal."
+                        }
+                    }
+                },
+                {
+                    "id": 9,
+                    "categoryId": "category_teaching",
+                    "img": "images/portfolio/cover-ai-workshop.svg",
+                    "faIcon": "fa-solid fa-flask",
+                    "faIconColors": { "bg": "#38bdf8", "fill": "#070d16" },
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://github.com/Jbraulio85/ai_data_workshop",
+                                "tooltipString": "see_on_github",
+                                "faIcon": "fa-brands fa-github"
+                            }
+                        ],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "16:9",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "AI Data Workshop",
+                            "text": "<b>Problem:</b> teams need a practical path to integrate AI as a service into fullstack apps.<br/><b>Approach:</b> monorepo workshop covering LLM integration patterns for real products.<br/><b>Stack:</b> JavaScript monorepo, AI service integration.<br/><b>Outcome:</b> teachable workshop used to onboard builders into AI-assisted delivery."
+                        },
+                        "es": {
+                            "title": "AI Data Workshop",
+                            "text": "<b>Problema:</b> los equipos necesitan una ruta práctica para integrar IA como servicio en apps fullstack.<br/><b>Enfoque:</b> workshop en monorepo con patrones de integración LLM para productos reales.<br/><b>Stack:</b> monorepo JavaScript, integración de servicios de IA.<br/><b>Resultado:</b> workshop usable para onboarding de builders en entrega asistida por IA."
+                        }
+                    }
+                },
+                {
+                    "id": 10,
+                    "categoryId": "category_opensource",
+                    "img": "images/portfolio/cover-kinalcast.svg",
                     "faIcon": "fa-solid fa-video",
                     "faIconColors": { "bg": "#9146FF", "fill": "#ffffff" },
                     "preview": {
@@ -115,46 +285,19 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "KinalCast - Twitch Clone",
-                            "text": "Live streaming platform clone built with <b>React</b>, <b>TypeScript</b>, and modern web technologies. Features channel management, live chat, and video streaming integration."
+                            "title": "KinalCast",
+                            "text": "Live streaming platform clone built with <b>React</b> and <b>TypeScript</b>. Channel management, live chat, and modern streaming UI patterns."
                         },
                         "es": {
-                            "title": "KinalCast - Clon de Twitch",
-                            "text": "Plataforma de transmisión en vivo construida con <b>React</b>, <b>TypeScript</b> y tecnologías web modernas. Incluye gestión de canales y chat en vivo."
+                            "title": "KinalCast",
+                            "text": "Plataforma de transmisión en vivo construida con <b>React</b> y <b>TypeScript</b>. Gestión de canales, chat en vivo y patrones modernos de UI para streaming."
                         }
                     }
                 },
                 {
-                    "id": 4,
-                    "categoryId": "category_utilities",
-                    "faIcon": "fa-brands fa-docker",
-                    "faIconColors": { "bg": "#2496ED", "fill": "#ffffff" },
-                    "preview": {
-                        "links": [
-                            {
-                                "href": "https://github.com/Jbraulio85/Zeabur-deploy-docker-MERN",
-                                "tooltipString": "see_on_github",
-                                "faIcon": "fa-brands fa-github"
-                            }
-                        ],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "16:9",
-                        "youtubeVideo": ""
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "MERN Docker Deployment",
-                            "text": "Complete MERN stack application with <b>Docker</b> containerization and <b>Zeabur</b> cloud deployment. Features MongoDB integration, Express.js backend, and React frontend with CI/CD pipeline."
-                        },
-                        "es": {
-                            "title": "Despliegue MERN con Docker",
-                            "text": "Aplicación completa del stack MERN con containerización en <b>Docker</b> y despliegue en la nube con <b>Zeabur</b>. Incluye integración de MongoDB y pipeline CI/CD."
-                        }
-                    }
-                },
-                {
-                    "id": 6,
-                    "categoryId": "category_utilities",
+                    "id": 11,
+                    "categoryId": "category_opensource",
+                    "img": "images/portfolio/cover-library.svg",
                     "faIcon": "fa-solid fa-book",
                     "faIconColors": { "bg": "#3498DB", "fill": "#ffffff" },
                     "preview": {
@@ -171,46 +314,19 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "Smart Library System",
-                            "text": "Full-stack library management system with client-server architecture built with <b>JavaScript</b>. Features book catalog, user management, lending system, and real-time data synchronization."
+                            "title": "Smart Library",
+                            "text": "Full-stack library management with catalog, user management, lending flows, and client-server sync built in <b>JavaScript</b>."
                         },
                         "es": {
-                            "title": "Sistema de Biblioteca Inteligente",
-                            "text": "Sistema de gestión de bibliotecas full-stack con arquitectura cliente-servidor construido con <b>JavaScript</b>. Incluye catálogo de libros, gestión de usuarios y sincronización de datos en tiempo real."
+                            "title": "Smart Library",
+                            "text": "Gestión de bibliotecas full-stack con catálogo, usuarios, préstamos y sincronización cliente-servidor en <b>JavaScript</b>."
                         }
                     }
                 },
                 {
-                    "id": 7,
-                    "categoryId": "category_utilities",
-                    "faIcon": "fa-solid fa-key",
-                    "faIconColors": { "bg": "#F39C12", "fill": "#ffffff" },
-                    "preview": {
-                        "links": [
-                            {
-                                "href": "https://github.com/Jbraulio85/Java-AuthSystem",
-                                "tooltipString": "see_on_github",
-                                "faIcon": "fa-brands fa-github"
-                            }
-                        ],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "16:9",
-                        "youtubeVideo": ""
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "Java Authentication System",
-                            "text": "Desktop authentication system (Login & Register) built with <b>JavaFX v21</b> and <b>MySQL</b> persistence. Features user registration, secure login, and database integration for data management."
-                        },
-                        "es": {
-                            "title": "Sistema de Autenticación Java",
-                            "text": "Sistema de autenticación de escritorio (Login & Register) construido con <b>JavaFX v21</b> y persistencia en <b>MySQL</b>. Incluye registro de usuarios, login seguro e integración con base de datos."
-                        }
-                    }
-                },
-                {
-                    "id": 8,
-                    "categoryId": "category_web",
+                    "id": 12,
+                    "categoryId": "category_opensource",
+                    "img": "images/portfolio/cover-fullstack.svg",
                     "faIcon": "fa-solid fa-server",
                     "faIconColors": { "bg": "#2ECC71", "fill": "#ffffff" },
                     "preview": {
@@ -227,106 +343,12 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "Full-Stack Random Project",
-                            "text": "Dockerized full-stack application with <b>Docker Compose</b> orchestration, <b>Nginx</b> reverse proxy, SSL/HTTPS configuration, and separate client/server architecture. Production-ready deployment setup."
+                            "title": "Full-Stack Docker / Nginx",
+                            "text": "Production-oriented full-stack setup with <b>Docker Compose</b>, <b>Nginx</b> reverse proxy, SSL/HTTPS, and separated client/server services."
                         },
                         "es": {
-                            "title": "Proyecto Full-Stack Random",
-                            "text": "Aplicación full-stack dockerizada con orquestación <b>Docker Compose</b>, proxy inverso <b>Nginx</b>, configuración SSL/HTTPS y arquitectura cliente/servidor separada. Setup listo para producción."
-                        }
-                    }
-                },
-                {
-                    "id": 9,
-                    "categoryId": "category_apps",
-                    "faIcon": "fa-solid fa-mobile-screen-button",
-                    "faIconColors": { "bg": "#E74C3C", "fill": "#ffffff" },
-                    "preview": {
-                        "links": [
-                            {
-                                "href": "https://github.com/Jbraulio85/ReactNativePPokemon",
-                                "tooltipString": "see_on_github",
-                                "faIcon": "fa-brands fa-github"
-                            }
-                        ],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "16:9",
-                        "youtubeVideo": ""
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "Pokémon Pokedex App",
-                            "text": "Pokedex mobile application built with <b>React Native</b> and <b>Expo</b>. Cross-platform app featuring Pokémon data browsing, detailed information, and modern mobile UI. Based on Platzi React Native course."
-                        },
-                        "es": {
-                            "title": "App Pokedex Pokémon",
-                            "text": "Aplicación móvil Pokedex construida con <b>React Native</b> y <b>Expo</b>. App multiplataforma con navegación de datos Pokémon, información detallada y UI móvil moderna. Basado en curso de Platzi."
-                        }
-                    }
-                },
-                {
-                    "id": 10,
-                    "categoryId": "category_web",
-                    "faIcon": "fa-solid fa-graduation-cap",
-                    "faIconColors": { "bg": "#4CAF50", "fill": "#ffffff" },
-                    "preview": {
-                        "links": [],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "16:9",
-                        "youtubeVideo": ""
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "CET - Kinal School Management System",
-                            "text": "Comprehensive educational administrative software for managing grades, donations, enrollments, and reports. Built with <b>Laravel</b>, <b>Inertia.js</b>, and <b>Vue.js</b>. <i>(Internal institutional project — private repository, no public deployment)</i>"
-                        },
-                        "es": {
-                            "title": "CET - Sistema Administrativo Kinal",
-                            "text": "Software administrativo educativo completo para gestión de notas, donaciones, inscripciones y reportes. Construido con <b>Laravel</b>, <b>Inertia.js</b> y <b>Vue.js</b>. <i>(Proyecto institucional interno — repositorio privado, sin despliegue público)</i>"
-                        }
-                    }
-                },
-                {
-                    "id": 11,
-                    "categoryId": "category_utilities",
-                    "faIcon": "fa-solid fa-brain",
-                    "faIconColors": { "bg": "#9C27B0", "fill": "#ffffff" },
-                    "preview": {
-                        "links": [],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "16:9",
-                        "youtubeVideo": ""
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "KIARA - Kinal's AI Model",
-                            "text": "Exclusive artificial intelligence model developed for Kinal. Custom-trained AI system for educational and institutional purposes. <i>(Internal institutional project — private repository, no public deployment)</i>"
-                        },
-                        "es": {
-                            "title": "KIARA - Modelo de IA de Kinal",
-                            "text": "Modelo de inteligencia artificial exclusivo desarrollado para Kinal. Sistema de IA personalizado para propósitos educativos e institucionales. <i>(Proyecto institucional interno — repositorio privado, sin despliegue público)</i>"
-                        }
-                    }
-                },
-                {
-                    "id": 12,
-                    "categoryId": "category_utilities",
-                    "faIcon": "fa-solid fa-file-invoice",
-                    "faIconColors": { "bg": "#FF5722", "fill": "#ffffff" },
-                    "preview": {
-                        "links": [],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "16:9",
-                        "youtubeVideo": ""
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "FEEL Integrations - DTE Certification API",
-                            "text": "Integration API for electronic invoice and receipt certification (DTE). Handles validation, digital signatures, and compliance with tax authority requirements. <i>(Internal institutional project — private repository, no public deployment)</i>"
-                        },
-                        "es": {
-                            "title": "Integraciones FEEL - API Certificación DTE",
-                            "text": "API de integración para certificación de facturas y recibos electrónicos (DTE). Maneja validación, firmas digitales y cumplimiento de requisitos tributarios. <i>(Proyecto institucional interno — repositorio privado, sin despliegue público)</i>"
+                            "title": "Full-Stack Docker / Nginx",
+                            "text": "Setup fullstack orientado a producción con <b>Docker Compose</b>, proxy inverso <b>Nginx</b>, SSL/HTTPS y servicios cliente/servidor separados."
                         }
                     }
                 }

@@ -13,23 +13,13 @@
             "localized_name": "Braulio Echeverría",
             "localized_name_stylized": "Braulio {{Echeverría}}",
             "status_message_available_for_work": "Open to collaborate!",
-            "roles": [
-                "Full Stack Developer",
-                "Java & .NET Developer",
-                "Mobile Developer",
-                "Backend Engineer"
-            ]
+            "roles": ["Full Stack Developer", "EdTech / AI Builder", "Educator"]
         },
         "es": {
             "localized_name": "Braulio Echeverría",
             "localized_name_stylized": "Braulio {{Echeverría}}",
             "status_message_available_for_work": "¡Abierto a colaborar!",
-            "roles": [
-                "Desarrollador Full Stack",
-                "Desarrollador Java & .NET",
-                "Desarrollador Mobile",
-                "Integrador LLM, STT, TTS"
-            ]
+            "roles": ["Desarrollador Full Stack", "Builder EdTech / IA", "Docente"]
         }
     }
 }

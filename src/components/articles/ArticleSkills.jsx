@@ -6,7 +6,6 @@ import Collapsable from '/src/components/capabilities/Collapsable.jsx'
 import { useViewport } from '/src/providers/ViewportProvider.jsx'
 import { useConstants } from '/src/hooks/constants.js'
 import AvatarView from '/src/components/generic/AvatarView.jsx'
-import { useLocation } from '/src/providers/LocationProvider.jsx'
 import NumberAnimation from '/src/components/generic/NumberAnimation.jsx'
 import { useSanitizer } from '/src/hooks/sanitizer.js'
 
@@ -115,14 +114,11 @@ function ArticleSkillsItem({ itemWrapper }) {
  */
 function ArticleSkillsItemInfo({ itemWrapper }) {
     const utils = useUtils()
-    const location = useLocation()
     const sanitizer = useSanitizer()
 
     const percentage = itemWrapper.percentage
-    const initialPercentage =
-        location.getActiveSection()?.id === itemWrapper.articleWrapper.sectionId ? percentage : 0
-
-    const [animationPercentage, setAnimationPercentage] = useState(initialPercentage)
+    // Scroll layout mounts every section; animate as soon as the item is present.
+    const [animationPercentage, setAnimationPercentage] = useState(0)
 
     const level = itemWrapper.locales.level
     const description = itemWrapper.locales.text
@@ -141,8 +137,8 @@ function ArticleSkillsItemInfo({ itemWrapper }) {
     if (!experienceTime) descriptionClass += ` mt-1`
 
     useEffect(() => {
-        setAnimationPercentage(initialPercentage)
-    }, [location.getActiveSection()])
+        setAnimationPercentage(percentage || 0)
+    }, [percentage])
 
     return (
         <div className={`article-skills-item-info`}>
@@ -168,7 +164,7 @@ function ArticleSkillsItemInfo({ itemWrapper }) {
                         <NumberAnimation
                             className={`article-skills-item-title-percentage text-3`}
                             id={`article-skills-item-title-percentage-${itemWrapper.uniqueId}`}
-                            initialValue={initialPercentage}
+                            initialValue={0}
                             targetValue={animationPercentage}
                             format={`{n}%`}
                         />

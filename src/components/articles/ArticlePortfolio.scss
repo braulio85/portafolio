@@ -1,96 +1,111 @@
 @import '/src/styles/extend.scss';
 
 div.article-portfolio-items {
-    --item-gap: 40px;
-    --padding: 25px 25px 25px;
-    --avatar-size: 95px;
-    --avatar-border-size: 6px;
-    --margin-top: 10px;
-
-    @include media-breakpoint-down(lg) {
-        --item-gap: 30px;
-        --avatar-size: 85px;
-    }
-
-    @include media-breakpoint-down(sm) {
-        --avatar-size: 80px;
-        --margin-top: 5px;
-    }
-}
-
-/** ---------------- BASE GRID ---------------- */
-div.article-portfolio-items {
+    --item-gap: 1.5rem;
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     gap: var(--item-gap);
 }
 
-/** ---------- 2 ITEMS PER ROW ---------------- */
 div.article-portfolio-items-2-per-row,
 div.article-portfolio-items-3-per-row {
     grid-template-columns: repeat(2, 1fr);
+
+    @include media-breakpoint-down(md) {
+        grid-template-columns: 1fr;
+    }
 }
 
-/** ---------- 3 ITEMS PER ROW ---------------- */
-div.article-portfolio-items-3-per-row {
-    grid-template-columns: repeat(3, 1fr);
-}
-
-div.article-portfolio-item {
+.article-portfolio-item {
     position: relative;
     display: flex;
     flex-direction: column;
     height: 100%;
     width: 100%;
+    overflow: hidden;
+    background: linear-gradient(180deg, rgba(21, 30, 45, 0.95), rgba(12, 19, 32, 0.98));
+    border: 1px solid rgba(42, 53, 72, 0.9);
+    border-radius: 18px;
+    transition:
+        transform 0.28s ease,
+        border-color 0.28s ease,
+        box-shadow 0.28s ease;
 
-    background-color: var(--theme-boards-background);
-    border-radius: $standard-border-radius;
-
-    padding: var(--padding);
-    margin-top: var(--margin-top);
+    &:hover {
+        transform: translateY(-4px);
+        border-color: rgba(255, 90, 106, 0.45);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+    }
 }
 
-div.article-portfolio-item-avatar {
-    width: var(--avatar-size);
-    height: var(--avatar-size);
-    border: var(--avatar-border-size) solid var(--theme-boards-background);
-    border-radius: 100%;
-    font-size: calc(var(--avatar-size) / 2.3);
+.article-portfolio-item-cover {
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #0a101a;
 
-    position: absolute;
-    top: calc(var(--avatar-size) * -0.13);
-    right: calc(var(--avatar-size) * -0.13);
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.4s ease;
+    }
+
+    .article-portfolio-item:hover & img {
+        transform: scale(1.03);
+    }
 }
 
-div.article-portfolio-item-title {
+.article-portfolio-item-content {
     display: flex;
     flex-direction: column;
-    align-items: start;
-    width: calc(100% - var(--avatar-size) * 0.83);
+    gap: 0.85rem;
+    padding: 1.25rem 1.3rem 1.35rem;
+    flex: 1;
+}
 
-    h5 {
-        font-weight: bold;
+.article-portfolio-item-title {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+
+    .article-portfolio-item-title-category {
         color: var(--theme-primary);
-        margin-bottom: 0;
+        margin: 0;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        font-size: 0.72rem;
+        font-weight: 600;
     }
 
-    div.article-portfolio-item-title-category {
-        color: var(--theme-texts-light-2);
-        margin-top: 5px;
-        margin-left: 8px;
+    .article-portfolio-item-title-main {
+        font-family: $headings-font-family;
+        font-size: 1.35rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        margin: 0;
+        color: var(--theme-texts);
     }
 }
 
-div.article-portfolio-item-body {
-    margin-top: 12px;
+.article-portfolio-item-body {
     flex-grow: 1;
 
-    div.article-portfolio-item-body-description {
-        margin-top: 12px;
-        color: var(--theme-texts-light-1);
+    .article-portfolio-item-body-description {
+        color: var(--theme-texts-light-4);
+        line-height: 1.55;
+
+        b {
+            color: var(--theme-texts);
+        }
+
+        i {
+            color: var(--theme-texts-light-2);
+        }
     }
 }
 
-div.article-portfolio-item-footer {
-    margin-top: 10px;
+.article-portfolio-item-footer {
+    margin-top: auto;
+    padding-top: 0.25rem;
 }

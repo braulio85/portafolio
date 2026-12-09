@@ -1,7 +1,11 @@
 name = "portfolio-contact-ack"
 main = "src/index.js"
-compatibility_date = "2025-07-01"
+compatibility_date = "2025-12-01"
 workers_dev = true
+
+# Secrets (wrangler secret put):
+# - RESEND_API_KEY
+# - TURNSTILE_SECRET (optional; when set, siteverify is enforced)
 
 [vars]
 RESEND_FROM = "Braulio Echeverría <noreply@jbrau.dev>"

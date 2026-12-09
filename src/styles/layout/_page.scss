@@ -1,29 +1,25 @@
 /**
- * @author Ryan Balieiro
- * @description App general layout styles.
+ * App general layout — document scroll (template slideshow removed).
  */
+
+html {
+    scroll-behavior: smooth;
+}
 
 body {
     overflow-x: hidden !important;
+    overflow-y: auto !important;
+    position: relative !important;
     touch-action: manipulation;
     width: 100%;
     background-color: $loader-background;
-
-    @include media-breakpoint-up($max-breakpoint-for-tabbed-interface) {
-        position: fixed !important;
-        overflow-y: hidden !important;
-    }
+    font-family: $font-family-base;
 }
 
 body.body-theme {
     background-color: var(--theme-background) !important;
-}
-
-body.body-android {
-    @include media-breakpoint-up($max-breakpoint-for-tabbed-interface) {
-        position: relative !important;
-        overflow-y: auto !important;
-    }
+    background-image: var(--atmosphere-glow);
+    background-attachment: fixed;
 }
 
 /** ------------ SELECTION STYLES ------------ **/
@@ -50,6 +46,17 @@ body.body-android {
     }
 }
 
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--theme-scrollbar-track);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--theme-scrollbar-thumb);
+    border-radius: 999px;
+}
+
 /** ------------ PLACEHOLDER STYLES ------------ **/
 ::-webkit-input-placeholder {
     color: var(--theme-opacity-border-accent);
@@ -70,4 +77,16 @@ body.body-android {
 }
 *::placeholder {
     color: var(--theme-opacity-border-accent) !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+.eq-h1,
+.eq-h2,
+.eq-h3,
+.eq-h4 {
+    font-family: $headings-font-family;
+    letter-spacing: -0.02em;
 }

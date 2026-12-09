@@ -205,6 +205,7 @@ function ArticleContactFormContent({ dataWrapper, selectedItemCategoryId, setSho
                     name,
                     email,
                     language: language.selectedLanguageId || 'es',
+                    turnstileToken,
                 })
                 .catch(() => {})
         }
@@ -277,6 +278,7 @@ function ArticleContactFormContent({ dataWrapper, selectedItemCategoryId, setSho
                                         options={{
                                             theme: 'dark',
                                             size: 'normal',
+                                            action: 'contact',
                                         }}
                                     />
                                 </div>

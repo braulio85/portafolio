@@ -9,8 +9,6 @@ export const useApi = () => {
         analytics,
     }
 }
-//adfasdfasdfasdfasdfasd
-// esta es una prueba en vivo
 const validators = {
     /**
      * @param {String} name
@@ -115,9 +113,9 @@ const handlers = {
     },
 
     /**
-     * Sends an automatic acknowledgment email via the secure Cloud Function (Resend).
+     * Sends an automatic acknowledgment email via the Cloudflare Worker (Resend).
      * Failures are swallowed so EmailJS delivery remains the source of truth for you.
-     * @param {{name: string, email: string, language?: string}} payload
+     * @param {{name: string, email: string, language?: string, turnstileToken?: string}} payload
      * @return {Promise<{success: boolean}>}
      */
     sendContactAcknowledgment: async (payload) => {
@@ -135,6 +133,7 @@ const handlers = {
                     name: payload.name,
                     email: payload.email,
                     language: payload.language || 'es',
+                    turnstileToken: payload.turnstileToken || '',
                 }),
             })
             if (!result.ok) return { success: false }
@@ -148,20 +147,8 @@ const handlers = {
 
 const analytics = {
     /**
-     * @description This method can be used to report a visit to an external analytics service.
-     * Here, you can integrate Google Analytics, Mixpanel, or your own custom analytics implementation.
+     * Visits are tracked by Plausible; keep a no-op for template compatibility.
      * @returns {Promise<void>}
      */
-    reportVisit: async () => {
-        await fetch('https://admin.ryanbalieiro.com/api/analytics/mock', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-                params: {
-                    url: Utils.url.getRootLocation(),
-                    template_id: 'react-portfolio',
-                },
-            }),
-        })
-    },
+    reportVisit: async () => {},
 }
