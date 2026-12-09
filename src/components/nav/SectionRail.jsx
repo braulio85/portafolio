@@ -1,17 +1,9 @@
 import './SectionRail.scss'
-import React, { useEffect, useState } from 'react'
+import React from 'react'
 import { useNavigation } from '/src/providers/NavigationProvider.jsx'
 
 function SectionRail({ sectionLinks = [] }) {
     const navigation = useNavigation()
-    const [showTop, setShowTop] = useState(false)
-
-    useEffect(() => {
-        const onScroll = () => setShowTop(window.scrollY > 480)
-        onScroll()
-        window.addEventListener('scroll', onScroll, { passive: true })
-        return () => window.removeEventListener('scroll', onScroll)
-    }, [])
 
     if (!sectionLinks.length) return null
 
@@ -32,10 +24,10 @@ function SectionRail({ sectionLinks = [] }) {
 
             <button
                 type="button"
-                className={`section-rail__top ${showTop ? 'is-visible' : ''}`}
-                aria-label="Volver arriba"
-                title="Volver arriba"
-                onClick={() => navigation.navigateToSectionWithId('about')}
+                className="section-rail__top is-visible"
+                aria-label="Inicio"
+                title="Inicio"
+                onClick={() => navigation.navigateToHome()}
             >
                 ↑
             </button>

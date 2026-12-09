@@ -170,7 +170,7 @@
                 {
                     "id": 6,
                     "categoryId": "category_platforms",
-                    "img": "images/portfolio/cover-cet.svg",
+                    "img": "images/portfolio/cover-cet.webp",
                     "faIcon": "fa-solid fa-building-columns",
                     "faIconColors": { "bg": "#fbbf24", "fill": "#070d16" },
                     "preview": {

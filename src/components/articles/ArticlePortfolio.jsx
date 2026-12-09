@@ -7,6 +7,7 @@ import { useConstants } from '/src/hooks/constants.js'
 import ArticleItemPreviewMenu from '/src/components/articles/partials/ArticleItemPreviewMenu.jsx'
 import { useLanguage } from '/src/providers/LanguageProvider.jsx'
 import { useSanitizer } from '/src/hooks/sanitizer.js'
+import { useUtils } from '/src/hooks/utils.js'
 
 function ArticlePortfolio({ dataWrapper, id }) {
     const [selectedItemCategoryId, setSelectedItemCategoryId] = useState(null)
@@ -71,13 +72,15 @@ function ArticlePortfolioItems({ dataWrapper, selectedItemCategoryId }) {
 }
 
 function ArticlePortfolioItem({ itemWrapper }) {
+    const utils = useUtils()
     const cover = itemWrapper.img || itemWrapper.preview?.screenshots?.[0] || null
+    const coverSrc = cover ? utils.file.resolvePath(cover) : null
 
     return (
         <article className={`article-portfolio-item`}>
-            {cover && (
+            {coverSrc && (
                 <div className="article-portfolio-item-cover">
-                    <img src={cover} alt="" loading="lazy" width="640" height="360" />
+                    <img src={coverSrc} alt="" loading="lazy" width="640" height="360" />
                 </div>
             )}
 

@@ -42,10 +42,10 @@ function NavSticky({ profile, sectionLinks = [] }) {
             <div className="nav-sticky__inner">
                 <a
                     className="nav-sticky__brand"
-                    href="#about"
+                    href="#home"
                     onClick={(e) => {
                         e.preventDefault()
-                        onNavigate('#about')
+                        onNavigate('#home')
                     }}
                 >
                     <img

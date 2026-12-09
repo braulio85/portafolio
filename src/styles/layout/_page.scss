@@ -1,9 +1,9 @@
 /**
- * App general layout — document scroll (template slideshow removed).
+ * App general layout — section slideshow + home landing.
  */
 
 html {
-    scroll-behavior: smooth;
+    scroll-behavior: auto;
 }
 
 body {
@@ -14,6 +14,23 @@ body {
     width: 100%;
     background-color: $loader-background;
     font-family: $font-family-base;
+}
+
+@include media-breakpoint-up(md) {
+    body.body-theme {
+        overflow-y: hidden !important;
+        height: 100%;
+    }
+
+    html {
+        height: 100%;
+    }
+
+    #root,
+    .layout,
+    .layout-content {
+        height: 100%;
+    }
 }
 
 body.body-theme {
@@ -59,24 +76,28 @@ body.body-theme {
 
 /** ------------ PLACEHOLDER STYLES ------------ **/
 ::-webkit-input-placeholder {
-    color: var(--theme-opacity-border-accent);
+    color: var(--theme-texts-light-2);
+    opacity: 0.85;
 }
 *:-moz-placeholder {
-    color: var(--theme-opacity-border-accent) !important;
-    opacity: 1;
+    color: var(--theme-texts-light-2) !important;
+    opacity: 0.85;
 }
 *::-moz-placeholder {
-    color: var(--theme-opacity-border-accent) !important;
-    opacity: 1;
+    color: var(--theme-texts-light-2) !important;
+    opacity: 0.85;
 }
 *:-ms-input-placeholder {
-    color: var(--theme-opacity-border-accent) !important;
+    color: var(--theme-texts-light-2) !important;
+    opacity: 0.85;
 }
 *::-ms-input-placeholder {
-    color: var(--theme-opacity-border-accent) !important;
+    color: var(--theme-texts-light-2) !important;
+    opacity: 0.85;
 }
 *::placeholder {
-    color: var(--theme-opacity-border-accent) !important;
+    color: var(--theme-texts-light-2) !important;
+    opacity: 0.85;
 }
 
 h1,

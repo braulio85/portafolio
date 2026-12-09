@@ -3,29 +3,36 @@
 .layout-slideshow {
     display: grid;
     grid-template-columns: 1fr;
-    width: calc(100% + var(--default-card-spacing));
-    height: 100%;
-    padding: 1.25rem 3rem 1.25rem calc(3rem + var(--default-card-spacing));
-    overflow-x: hidden;
-
-    @include media-breakpoint-down(xl) {
-        padding: 10px calc(var(--default-card-spacing) + 10px) 10px 10px;
-        height: 100%;
-    }
+    width: 100%;
+    height: calc(100svh - 72px);
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0.75rem 1.25rem 1.25rem;
+    overflow: hidden;
+    position: relative;
 
     @include media-breakpoint-down(lg) {
-        padding: 0 var(--default-card-spacing) 0 0;
-        height: 100%;
+        height: calc(100svh - 64px);
+        padding: 0.5rem 0.85rem 1rem;
     }
 
-    @include media-breakpoint-down($max-breakpoint-for-tabbed-interface) {
-        margin: 0;
+    @include media-breakpoint-down(md) {
         height: auto;
+        min-height: calc(100svh - 64px);
+        overflow: visible;
     }
 }
 
 .layout-slideshow-transitioning {
-    @include media-breakpoint-down($max-breakpoint-for-tabbed-interface) {
+    @include media-breakpoint-down(md) {
         overflow: hidden;
     }
+}
+
+.portfolio-shell {
+    width: 100%;
+}
+
+.portfolio-shell--home {
+    min-height: calc(100svh - 72px);
 }

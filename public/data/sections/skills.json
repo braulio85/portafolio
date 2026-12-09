@@ -475,6 +475,60 @@
                         "en": { "title": "PHP", "text": "Laravel institutional apps." },
                         "es": { "title": "PHP", "text": "Apps institucionales Laravel." }
                     }
+                },
+                {
+                    "id": 5,
+                    "img": "",
+                    "faIcon": "fa-solid fa-code",
+                    "faIconColors": { "bg": "", "fill": "#3178C6" },
+                    "date": { "year": 2021, "month": 6 },
+                    "percentage": 90,
+                    "locales": {
+                        "en": {
+                            "title": "TypeScript",
+                            "text": "Typed product clients, Nest/Fastify APIs, safer refactors."
+                        },
+                        "es": {
+                            "title": "TypeScript",
+                            "text": "Clientes tipados, APIs Nest/Fastify y refactors más seguros."
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "img": "",
+                    "faIcon": "fa-solid fa-database",
+                    "faIconColors": { "bg": "", "fill": "#336791" },
+                    "date": { "year": 2020, "month": 8 },
+                    "percentage": 86,
+                    "locales": {
+                        "en": {
+                            "title": "SQL",
+                            "text": "PostgreSQL schemas, queries, and pgvector similarity work."
+                        },
+                        "es": {
+                            "title": "SQL",
+                            "text": "Esquemas PostgreSQL, consultas y señales con pgvector."
+                        }
+                    }
+                },
+                {
+                    "id": 7,
+                    "img": "",
+                    "faIcon": "fa-solid fa-terminal",
+                    "faIconColors": { "bg": "", "fill": "#4EAA25" },
+                    "date": { "year": 2019, "month": 3 },
+                    "percentage": 84,
+                    "locales": {
+                        "en": {
+                            "title": "Bash / Shell",
+                            "text": "Compose profiles, CI scripts, Wrangler and deploy glue."
+                        },
+                        "es": {
+                            "title": "Bash / Shell",
+                            "text": "Perfiles Compose, scripts CI, Wrangler y pegamento de deploy."
+                        }
+                    }
                 }
             ]
         }

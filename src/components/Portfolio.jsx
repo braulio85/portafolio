@@ -5,9 +5,10 @@ import { useLanguage } from '/src/providers/LanguageProvider.jsx'
 import { useLocation } from '/src/providers/LocationProvider.jsx'
 import { useNavigation } from '/src/providers/NavigationProvider.jsx'
 import LayoutImageCache from '/src/components/layout/LayoutImageCache.jsx'
-import LayoutScroll from '/src/components/layout/LayoutScroll.jsx'
+import LayoutSlideshow from '/src/components/layout/LayoutSlideshow.jsx'
 import NavSticky from '/src/components/nav/NavSticky.jsx'
 import SectionRail from '/src/components/nav/SectionRail.jsx'
+import Mainpage from '/src/components/home/Mainpage.jsx'
 
 function Portfolio() {
     const data = useData()
@@ -16,6 +17,11 @@ function Portfolio() {
     const navigation = useNavigation()
 
     useEffect(() => {
+        if (navigation?.viewMode === 'home') {
+            document.title = 'Braulio Echeverría | Full Stack · EdTech / AI Builder · Docente'
+            return
+        }
+
         if (navigation?.targetSection) {
             const sectionTitle = language?.getTranslation(
                 navigation.targetSection.data?.title?.locales,
@@ -25,7 +31,7 @@ function Portfolio() {
         } else {
             document.title = 'Braulio Echeverría | Full Stack · EdTech / AI Builder · Docente'
         }
-    }, [navigation?.targetSection, language])
+    }, [navigation?.targetSection, navigation?.viewMode, language])
 
     if (!data || !language || !location || !navigation) {
         window.location.reload()
@@ -37,13 +43,25 @@ function Portfolio() {
     const sections = data.getSections()
     const backgroundStyle = settings.templateSettings.backgroundStyle
     const sectionLinks = navigation.sectionLinks
+    const isHome = navigation.viewMode === 'home'
 
     return (
         <Layout id={'react-portfolio'} backgroundStyle={backgroundStyle}>
             <LayoutImageCache profile={profile} settings={settings} sections={sections} />
             <NavSticky profile={profile} sectionLinks={sectionLinks} />
             <SectionRail sectionLinks={sectionLinks} />
-            <LayoutScroll sections={sections} profile={profile} />
+
+            <div className={`portfolio-shell ${isHome ? 'portfolio-shell--home' : ''}`}>
+                {isHome ? (
+                    <Mainpage profile={profile} />
+                ) : (
+                    <LayoutSlideshow
+                        sections={sections}
+                        currentSection={navigation.targetSection}
+                        previousSection={navigation.previousSection}
+                    />
+                )}
+            </div>
         </Layout>
     )
 }
