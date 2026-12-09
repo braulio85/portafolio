@@ -47,11 +47,12 @@
 }
 
 .nav-sticky__avatar {
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    object-fit: cover;
+    width: 42px;
+    height: 28px;
+    border-radius: 6px;
+    object-fit: contain;
     border: 1px solid rgba(255, 90, 106, 0.35);
+    background: rgba(7, 13, 22, 0.55);
     flex: 0 0 auto;
 }
 

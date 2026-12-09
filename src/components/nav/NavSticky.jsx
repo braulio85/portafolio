@@ -19,9 +19,7 @@ function NavSticky({ profile, sectionLinks = [] }) {
         language.getTranslation(profile?.locales, 'localized_name', null) ||
         profile?.name ||
         'Braulio'
-    const profilePictureUrl = utils.file.resolvePath(
-        language.parseJsonText(profile?.profilePictureUrl) || 'images/pictures/profile-picture.webp'
-    )
+    const brandMarkUrl = utils.file.resolvePath('/images/pictures/miniatura.webp')
 
     useEffect(() => {
         const onScroll = () => setScrolled(window.scrollY > 24)
@@ -50,10 +48,10 @@ function NavSticky({ profile, sectionLinks = [] }) {
                 >
                     <img
                         className="nav-sticky__avatar"
-                        src={profilePictureUrl}
+                        src={brandMarkUrl}
                         alt=""
-                        width="36"
-                        height="36"
+                        width="48"
+                        height="32"
                         loading="eager"
                         decoding="async"
                     />
