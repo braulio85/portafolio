@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <title>CV — José Braulio Echeverría</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap"
+            rel="stylesheet"
+        />
+        <style>
+            :root {
+                --ink: #1c2430;
+                --muted: #4a5568;
+                --line: #c9d0da;
+                --accent: #1e3a5f;
+                --paper: #ffffff;
+            }
+
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+
+            @page {
+                size: Letter;
+                margin: 0.42in 0.5in 0.4in 0.5in;
+            }
+
+            html,
+            body {
+                background: var(--paper);
+                color: var(--ink);
+                font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+                font-size: 8.85pt;
+                line-height: 1.28;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            @media print {
+                .page {
+                    zoom: 0.92;
+                }
+            }
+
+            .page {
+                width: 100%;
+                max-width: 8.5in;
+                margin: 0 auto;
+            }
+
+            header {
+                border-bottom: 2px solid var(--accent);
+                padding-bottom: 6px;
+                margin-bottom: 8px;
+            }
+
+            h1 {
+                font-family: 'Source Serif 4', Georgia, serif;
+                font-size: 18.5pt;
+                font-weight: 700;
+                letter-spacing: 0.01em;
+                color: var(--accent);
+                line-height: 1.05;
+            }
+
+            .headline {
+                margin-top: 2px;
+                font-size: 9.6pt;
+                font-weight: 600;
+                color: var(--ink);
+            }
+
+            .contact {
+                margin-top: 5px;
+                color: var(--muted);
+                font-size: 8pt;
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0 10px;
+            }
+
+            .contact span {
+                white-space: nowrap;
+            }
+            .contact a {
+                color: var(--muted);
+                text-decoration: none;
+            }
+
+            section {
+                margin-bottom: 7px;
+            }
+
+            h2 {
+                font-size: 8.4pt;
+                font-weight: 700;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                color: var(--accent);
+                border-bottom: 1px solid var(--line);
+                padding-bottom: 2px;
+                margin-bottom: 4px;
+            }
+
+            .summary {
+                color: var(--ink);
+                text-align: justify;
+                font-size: 8.7pt;
+            }
+
+            .job,
+            .edu {
+                margin-bottom: 5px;
+                page-break-inside: avoid;
+            }
+
+            .row {
+                display: flex;
+                justify-content: space-between;
+                align-items: baseline;
+                gap: 12px;
+            }
+
+            .role {
+                font-weight: 700;
+                font-size: 9.2pt;
+                color: var(--ink);
+            }
+
+            .org {
+                font-weight: 500;
+                color: var(--accent);
+                font-size: 8.6pt;
+            }
+
+            .meta {
+                color: var(--muted);
+                font-size: 7.9pt;
+                white-space: nowrap;
+                font-variant-numeric: tabular-nums;
+            }
+
+            .place {
+                color: var(--muted);
+                font-size: 7.9pt;
+                margin-top: 0;
+                margin-bottom: 2px;
+            }
+
+            ul {
+                margin-left: 1.05em;
+                margin-top: 1px;
+            }
+
+            li {
+                margin-bottom: 1px;
+                color: var(--ink);
+            }
+
+            .skills-grid {
+                display: grid;
+                grid-template-columns: 100px 1fr;
+                gap: 2px 8px;
+                page-break-inside: avoid;
+            }
+
+            .skills-grid dt {
+                font-weight: 600;
+                color: var(--accent);
+                font-size: 8.1pt;
+            }
+
+            .skills-grid dd {
+                color: var(--ink);
+                font-size: 8.2pt;
+            }
+
+            .certs {
+                list-style: none;
+                margin-left: 0;
+                display: flex;
+                flex-wrap: wrap;
+                gap: 2px 0;
+            }
+
+            .certs li {
+                width: 50%;
+                padding-right: 10px;
+                font-size: 7.9pt;
+                box-sizing: border-box;
+            }
+
+            .certs li::before {
+                content: '• ';
+                color: var(--accent);
+            }
+
+            .projects .role {
+                font-size: 8.6pt;
+            }
+            .projects .job {
+                margin-bottom: 3px;
+            }
+            .projects p {
+                color: var(--ink);
+                font-size: 8.1pt;
+                margin-top: 0;
+            }
+
+            footer.note {
+                margin-top: 5px;
+                padding-top: 4px;
+                border-top: 1px solid var(--line);
+                color: var(--muted);
+                font-size: 7.2pt;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="page">
+            <header>
+                <h1>José Braulio Echeverría</h1>
+                <p class="headline">Desarrollador Full Stack · Builder EdTech / IA · Docente</p>
+                <div class="contact">
+                    <span>Guatemala</span>
+                    <span
+                        ><a href="mailto:braulioecheverria@kinal.org.gt"
+                            >braulioecheverria@kinal.org.gt</a
+                        ></span
+                    >
+                    <span><a href="https://jbrau.dev">jbrau.dev</a></span>
+                    <span><a href="https://github.com/Jbraulio85">github.com/Jbraulio85</a></span>
+                    <span
+                        ><a href="https://www.linkedin.com/in/josebraulioe/"
+                            >linkedin.com/in/josebraulioe</a
+                        ></span
+                    >
+                </div>
+            </header>
+
+            <section>
+                <h2>Perfil profesional</h2>
+                <p class="summary">
+                    Desarrollador full stack y docente en Guatemala, especializado en plataformas
+                    EdTech e institucionales que combinan stacks web modernos con inteligencia
+                    artificial (LLM, STT, TTS). Diseño, construyo y endurezco sistemas de producto
+                    —evaluación, correo transaccional, administración escolar y tutores— con entrega
+                    en borde (Cloudflare Workers), contenedores y prácticas de seguridad.
+                    Complemento la ingeniería con docencia y mentoring en programación, Git,
+                    arquitectura limpia y fundamentos de ciberseguridad.
+                </p>
+            </section>
+
+            <section>
+                <h2>Experiencia profesional</h2>
+
+                <article class="job">
+                    <div class="row">
+                        <div>
+                            <div class="role">Desarrollador Sénior (Freelance)</div>
+                            <div class="org">Fundación Kinal</div>
+                        </div>
+                        <div class="meta">Ene. 2025 — Actualidad</div>
+                    </div>
+                    <div class="place">Remoto · Guatemala</div>
+                    <ul>
+                        <li>
+                            Liderazgo técnico de plataformas EdTech e institucionales: evaluación
+                            con IA, tutores, correo transaccional y admin escolar (CET + FEL/DTE).
+                        </li>
+                        <li>
+                            Producto con LLM/STT/TTS, rúbricas, sandboxes y orquestación n8n;
+                            monorepos multi-servicio (NestJS, .NET, Docker, CI/CD).
+                        </li>
+                        <li>
+                            Hardening de entrega con Cloudflare Workers, Turnstile, Resend y
+                            patrones edge.
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <div class="row">
+                        <div>
+                            <div class="role">Profesor de Informática</div>
+                            <div class="org">Fundación Kinal</div>
+                        </div>
+                        <div class="meta">Ago. 2022 — Actualidad</div>
+                    </div>
+                    <div class="place">Guatemala</div>
+                    <ul>
+                        <li>
+                            Diseño e impartición de mallas de POO, desarrollo web, Git y fundamentos
+                            de ciberseguridad.
+                        </li>
+                        <li>
+                            Coaching de producto en 6to Informática y mentoría en clean code, Scrum
+                            y entrega de calidad.
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <div class="row">
+                        <div>
+                            <div class="role">Especialista en Ventas y Servicios</div>
+                            <div class="org">Fundación Kinal</div>
+                        </div>
+                        <div class="meta">Ago. 2019 — Jul. 2022</div>
+                    </div>
+                    <div class="place">Guatemala</div>
+                    <ul>
+                        <li>Atención al cliente y ventas de programas de formación tecnológica.</li>
+                        <li>
+                            Orientación en inscripciones, seguimiento comercial y administración de
+                            catálogo y reportes.
+                        </li>
+                    </ul>
+                </article>
+            </section>
+
+            <section>
+                <h2>Formación académica</h2>
+
+                <article class="edu">
+                    <div class="row">
+                        <div>
+                            <div class="role">Licenciatura en Administración Educativa</div>
+                            <div class="org">Universidad del Istmo</div>
+                        </div>
+                        <div class="meta">2026 — En curso</div>
+                    </div>
+                    <div class="place">
+                        Guatemala · Gestión institucional, liderazgo educativo y desarrollo
+                        curricular
+                    </div>
+                </article>
+
+                <article class="edu">
+                    <div class="row">
+                        <div>
+                            <div class="role">
+                                PEM en Tecnologías de la Información y la Educación
+                            </div>
+                            <div class="org">Universidad del Istmo</div>
+                        </div>
+                        <div class="meta">2023 — 2024</div>
+                    </div>
+                    <div class="place">
+                        Guatemala · Pedagogía, planificación didáctica y diseño curricular
+                    </div>
+                </article>
+
+                <article class="edu">
+                    <div class="row">
+                        <div>
+                            <div class="role">Desarrollador Full Stack · Java y ASP.NET</div>
+                            <div class="org">Fundación Kinal</div>
+                        </div>
+                        <div class="meta">2022</div>
+                    </div>
+                    <div class="place">
+                        Guatemala · Backend Java / C# · .NET, web y bases de datos
+                    </div>
+                </article>
+            </section>
+
+            <section>
+                <h2>Competencias técnicas</h2>
+                <dl class="skills-grid">
+                    <dt>Lenguajes</dt>
+                    <dd>JavaScript, TypeScript, C#, Java, PHP, SQL, Bash</dd>
+                    <dt>Frontend</dt>
+                    <dd>React, Next.js, Angular, Vue / Inertia, React Native, Tailwind, SCSS</dd>
+                    <dt>Backend</dt>
+                    <dd>Node.js, NestJS, Fastify, .NET, Laravel, REST APIs, JWT</dd>
+                    <dt>Datos</dt>
+                    <dd>PostgreSQL, Redis, pgvector, MongoDB, MySQL</dd>
+                    <dt>Plataformas</dt>
+                    <dd>
+                        Cloudflare Workers, Docker, Firebase, Vercel, Render, Railway, servidores
+                        propios (VPS/Nginx/SSL)
+                    </dd>
+                    <dt>IA / EdTech</dt>
+                    <dd>
+                        LLM, STT, TTS, rúbricas, sandboxes, n8n, evaluación y tutores
+                        conversacionales
+                    </dd>
+                    <dt>Prácticas</dt>
+                    <dd>Monorepos pnpm, CI/CD, Git, Scrum, hardening (Turnstile, CSP, Resend)</dd>
+                </dl>
+            </section>
+
+            <section class="projects">
+                <h2>Proyectos destacados</h2>
+                <article class="job">
+                    <div class="role">Suites de evaluación y tutores con IA</div>
+                    <p>
+                        Productos institucionales con LLM/STT/TTS, rúbricas y flujos
+                        human-in-the-loop.
+                    </p>
+                </article>
+                <article class="job">
+                    <div class="role">KinalSports · monorepo multi-servicio</div>
+                    <p>
+                        Plataforma académica/deportiva con microservicios y mentoring de equipos
+                        estudiantiles.
+                    </p>
+                </article>
+                <article class="job">
+                    <div class="role">Mail Hub · correo transaccional institucional</div>
+                    <p>
+                        Hub de mensajería con plantillas, SMTP, panel admin y despliegue
+                        Dockerizado.
+                    </p>
+                </article>
+                <article class="job">
+                    <div class="role">CET · administración escolar + FEL/DTE</div>
+                    <p>
+                        Admin escolar con facturación electrónica guatemalteca (FEL/DTE) en Laravel.
+                    </p>
+                </article>
+            </section>
+
+            <section>
+                <h2>Certificaciones y cursos seleccionados</h2>
+                <ul class="certs">
+                    <li>CCNA: Introduction to Networks — Cisco</li>
+                    <li>Introduction to Cybersecurity — Cisco</li>
+                    <li>Cloud &amp; Virtualization — VMware IT Academy</li>
+                    <li>Professional Git &amp; GitHub — Platzi</li>
+                    <li>Object-Oriented Programming — Platzi</li>
+                    <li>Database Fundamentals — Platzi</li>
+                    <li>Practical React Native — Platzi</li>
+                    <li>Internet Networking — Platzi</li>
+                </ul>
+            </section>
+
+            <footer class="note">
+                Currículum actualizado — diciembre 2026 · Portfolio: jbrau.dev
+            </footer>
+        </div>
+    </body>
+</html>
