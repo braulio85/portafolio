@@ -4,11 +4,16 @@ import SectionBody from '/src/components/sections/SectionBody.jsx'
 import { useLanguage } from '/src/providers/LanguageProvider.jsx'
 import { useNavigation } from '/src/providers/NavigationProvider.jsx'
 import { useLocation } from '/src/providers/LocationProvider.jsx'
+import { useUtils } from '/src/hooks/utils.js'
 
 function LayoutScroll({ sections = [], profile }) {
     const language = useLanguage()
     const navigation = useNavigation()
     const location = useLocation()
+    const utils = useUtils()
+    const profilePictureUrl = utils.file.resolvePath(
+        language.parseJsonText(profile?.profilePictureUrl) || 'images/pictures/profile-picture.webp'
+    )
 
     useEffect(() => {
         const observer = new IntersectionObserver(
@@ -78,35 +83,71 @@ function LayoutScroll({ sections = [], profile }) {
 
                             {isHero && (
                                 <header className="layout-scroll__hero">
-                                    <p className="layout-scroll__eyebrow">jbrau.dev</p>
-                                    <h1
-                                        className="layout-scroll__brand"
-                                        dangerouslySetInnerHTML={{
-                                            __html: (titleLong || profile?.name || '').replace(
-                                                /\{\{([^}]+)\}\}/g,
-                                                '<span>$1</span>'
-                                            ),
-                                        }}
-                                    />
-                                    <p className="layout-scroll__tagline">
-                                        {language.getTranslation(
-                                            profile?.locales,
-                                            'roles',
-                                            []
-                                        )?.[0] || 'Full Stack Developer'}
-                                        {' · '}
-                                        {language.getTranslation(
-                                            profile?.locales,
-                                            'roles',
-                                            []
-                                        )?.[1] || 'EdTech / AI Builder'}
-                                        {' · '}
-                                        {language.getTranslation(
-                                            profile?.locales,
-                                            'roles',
-                                            []
-                                        )?.[2] || 'Educator'}
-                                    </p>
+                                    <div className="layout-scroll__hero-copy">
+                                        <p className="layout-scroll__eyebrow">jbrau.dev</p>
+                                        <h1
+                                            className="layout-scroll__brand"
+                                            dangerouslySetInnerHTML={{
+                                                __html: (titleLong || profile?.name || '').replace(
+                                                    /\{\{([^}]+)\}\}/g,
+                                                    '<span>$1</span>'
+                                                ),
+                                            }}
+                                        />
+                                        <p className="layout-scroll__tagline">
+                                            {language.getTranslation(
+                                                profile?.locales,
+                                                'roles',
+                                                []
+                                            )?.[0] || 'Full Stack Developer'}
+                                            {' · '}
+                                            {language.getTranslation(
+                                                profile?.locales,
+                                                'roles',
+                                                []
+                                            )?.[1] || 'EdTech / AI Builder'}
+                                            {' · '}
+                                            {language.getTranslation(
+                                                profile?.locales,
+                                                'roles',
+                                                []
+                                            )?.[2] || 'Educator'}
+                                        </p>
+                                        <div className="layout-scroll__hero-actions">
+                                            <button
+                                                type="button"
+                                                className="layout-scroll__cta layout-scroll__cta--primary"
+                                                onClick={() =>
+                                                    navigation.navigateToSectionWithId('portfolio')
+                                                }
+                                            >
+                                                {language.getSelectedLanguage()?.id === 'es'
+                                                    ? 'Ver trabajo'
+                                                    : 'See work'}
+                                            </button>
+                                            <button
+                                                type="button"
+                                                className="layout-scroll__cta"
+                                                onClick={() =>
+                                                    navigation.navigateToSectionWithId('contact')
+                                                }
+                                            >
+                                                {language.getSelectedLanguage()?.id === 'es'
+                                                    ? 'Contactar'
+                                                    : 'Contact'}
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div className="layout-scroll__hero-photo">
+                                        <img
+                                            src={profilePictureUrl}
+                                            alt={profile?.name || 'Profile'}
+                                            width="320"
+                                            height="320"
+                                            loading="eager"
+                                            decoding="async"
+                                        />
+                                    </div>
                                 </header>
                             )}
 

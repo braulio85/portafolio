@@ -30,6 +30,9 @@
 }
 
 .nav-sticky__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
     font-family: $headings-font-family;
     font-weight: 700;
     font-size: 1.15rem;
@@ -41,6 +44,15 @@
     &:hover {
         color: var(--theme-primary);
     }
+}
+
+.nav-sticky__avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid rgba(255, 90, 106, 0.35);
+    flex: 0 0 auto;
 }
 
 .nav-sticky__links {

@@ -1,20 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="CET + FEL">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="CET Admin Escolar + FEL/DTE">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="cet-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#070d16"/>
-      <stop offset="55%" stop-color="#121a27"/>
+      <stop offset="50%" stop-color="#121a27"/>
       <stop offset="100%" stop-color="#1a2436"/>
     </linearGradient>
-    <radialGradient id="r" cx="80%" cy="20%" r="50%">
-      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.45"/>
+    <radialGradient id="cet-glow" cx="78%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.42"/>
       <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="cet-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c2738"/>
+      <stop offset="100%" stop-color="#121925"/>
+    </linearGradient>
   </defs>
-  <rect width="1280" height="720" fill="url(#g)"/>
-  <rect width="1280" height="720" fill="url(#r)"/>
-  <rect x="64" y="64" width="8" height="120" fill="#fbbf24"/>
-  <text x="96" y="140" font-family="Manrope, Arial, sans-serif" font-size="28" fill="#8b96a8" letter-spacing="4">CASE STUDY</text>
-  <text x="96" y="230" font-family="Syne, Arial, sans-serif" font-size="72" font-weight="700" fill="#e8edf5">CET + FEL</text>
-  <text x="96" y="300" font-family="Manrope, Arial, sans-serif" font-size="32" fill="#8b96a8">School admin & billing</text>
-  <text x="96" y="640" font-family="Manrope, Arial, sans-serif" font-size="22" fill="#fbbf24">jbrau.dev</text>
+
+  <rect width="1280" height="720" fill="url(#cet-bg)"/>
+  <rect width="1280" height="720" fill="url(#cet-glow)"/>
+
+  <!-- accent bar -->
+  <rect x="64" y="64" width="8" height="120" rx="2" fill="#fbbf24"/>
+
+  <!-- labels -->
+  <text x="96" y="118" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#8b96a8" letter-spacing="5">CASE STUDY</text>
+  <text x="96" y="188" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#e8edf5">CET Admin Escolar</text>
+  <text x="96" y="242" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#fbbf24">+ FEL / DTE</text>
+  <text x="96" y="292" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#8b96a8">School ops · grades · invoices</text>
+
+  <!-- school building panel -->
+  <g transform="translate(720,170)">
+    <rect x="0" y="40" width="220" height="260" rx="18" fill="url(#cet-panel)" stroke="#2a3548" stroke-width="2"/>
+    <rect x="70" y="0" width="80" height="50" rx="6" fill="#243044"/>
+    <rect x="30" y="70" width="48" height="40" rx="4" fill="#0f1622" stroke="#fbbf24" stroke-opacity="0.45"/>
+    <rect x="86" y="70" width="48" height="40" rx="4" fill="#0f1622" stroke="#fbbf24" stroke-opacity="0.45"/>
+    <rect x="142" y="70" width="48" height="40" rx="4" fill="#0f1622" stroke="#fbbf24" stroke-opacity="0.45"/>
+    <rect x="30" y="128" width="48" height="40" rx="4" fill="#0f1622" stroke="#fbbf24" stroke-opacity="0.35"/>
+    <rect x="86" y="128" width="48" height="40" rx="4" fill="#0f1622" stroke="#fbbf24" stroke-opacity="0.35"/>
+    <rect x="142" y="128" width="48" height="40" rx="4" fill="#0f1622" stroke="#fbbf24" stroke-opacity="0.35"/>
+    <rect x="78" y="200" width="64" height="100" rx="6" fill="#0a101a" stroke="#fbbf24" stroke-width="2"/>
+    <circle cx="128" cy="252" r="4" fill="#fbbf24"/>
+  </g>
+
+  <!-- invoice / DTE card -->
+  <g transform="translate(980,250)">
+    <rect x="0" y="0" width="180" height="230" rx="14" fill="#162033" stroke="#fbbf24" stroke-width="2"/>
+    <rect x="22" y="28" width="100" height="10" rx="3" fill="#fbbf24" fill-opacity="0.85"/>
+    <rect x="22" y="52" width="136" height="8" rx="3" fill="#8b96a8" fill-opacity="0.55"/>
+    <rect x="22" y="72" width="118" height="8" rx="3" fill="#8b96a8" fill-opacity="0.4"/>
+    <rect x="22" y="92" width="128" height="8" rx="3" fill="#8b96a8" fill-opacity="0.35"/>
+    <rect x="22" y="130" width="136" height="1" fill="#2a3548"/>
+    <rect x="22" y="152" width="70" height="10" rx="3" fill="#fbbf24" fill-opacity="0.55"/>
+    <rect x="100" y="152" width="58" height="10" rx="3" fill="#e8edf5" fill-opacity="0.7"/>
+    <text x="22" y="206" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#fbbf24">DTE · FEL</text>
+  </g>
+
+  <text x="96" y="640" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#fbbf24">jbrau.dev</text>
 </svg>

@@ -1,8 +1,8 @@
 @import '/src/styles/extend.scss';
 
 div.article-timeline-item-info-for-timelines {
-    --content-padding: 25px 30px;
-    --date-badge-width: 220px;
+    --content-padding: 22px 26px;
+    --date-badge-width: 200px;
 
     @include media-breakpoint-down(xl) {
         --content-padding: 25px 30px;
@@ -40,14 +40,23 @@ div.article-timeline-item-info-for-timelines-header {
 
 div.article-timeline-item-info-for-timelines-header-title {
     display: flex;
+    align-items: flex-start;
     justify-content: space-between;
+    gap: 1rem;
     width: 100%;
     position: relative;
 
+    h4,
     h5 {
+        flex: 1 1 auto;
+        min-width: 0;
         font-weight: bold;
         margin-bottom: 10px;
-        max-width: calc(100% - var(--date-badge-width) * 1.15);
+        padding-right: 0.25rem;
+        max-width: calc(100% - var(--date-badge-width) - 1rem);
+        line-height: 1.25;
+        overflow-wrap: anywhere;
+
         @include media-breakpoint-down(xl) {
             max-width: 100%;
             margin-bottom: 15px;
@@ -55,11 +64,12 @@ div.article-timeline-item-info-for-timelines-header-title {
     }
 
     div.article-timeline-item-info-for-timelines-header-date-badge {
-        position: absolute;
-        right: -4px;
-        top: -4px;
+        position: static;
+        flex: 0 0 auto;
         font-size: 13px;
-        min-width: var(--date-badge-width) !important;
+        min-width: min(100%, var(--date-badge-width));
+        max-width: var(--date-badge-width);
+        margin-top: 2px;
     }
 }
 

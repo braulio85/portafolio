@@ -3,6 +3,7 @@ import React, { useEffect, useState } from 'react'
 import { useNavigation } from '/src/providers/NavigationProvider.jsx'
 import { useLanguage } from '/src/providers/LanguageProvider.jsx'
 import { useData } from '/src/providers/DataProvider.jsx'
+import { useUtils } from '/src/hooks/utils.js'
 import NavToolLanguagePicker from '/src/components/nav/tools/NavToolLanguagePicker.jsx'
 import NavToolResumeDownloader from '/src/components/nav/tools/NavToolResumeDownloader.jsx'
 
@@ -10,6 +11,7 @@ function NavSticky({ profile, sectionLinks = [] }) {
     const navigation = useNavigation()
     const language = useLanguage()
     const data = useData()
+    const utils = useUtils()
     const [scrolled, setScrolled] = useState(false)
     const [menuOpen, setMenuOpen] = useState(false)
 
@@ -17,6 +19,9 @@ function NavSticky({ profile, sectionLinks = [] }) {
         language.getTranslation(profile?.locales, 'localized_name', null) ||
         profile?.name ||
         'Braulio'
+    const profilePictureUrl = utils.file.resolvePath(
+        language.parseJsonText(profile?.profilePictureUrl) || 'images/pictures/profile-picture.webp'
+    )
 
     useEffect(() => {
         const onScroll = () => setScrolled(window.scrollY > 24)
@@ -43,7 +48,16 @@ function NavSticky({ profile, sectionLinks = [] }) {
                         onNavigate('#about')
                     }}
                 >
-                    {brand}
+                    <img
+                        className="nav-sticky__avatar"
+                        src={profilePictureUrl}
+                        alt=""
+                        width="36"
+                        height="36"
+                        loading="eager"
+                        decoding="async"
+                    />
+                    <span>{brand}</span>
                 </a>
 
                 <button

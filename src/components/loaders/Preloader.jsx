@@ -136,7 +136,7 @@ function Preloader({ children, preloaderSettings }) {
             () => {
                 setState(PreloaderState.HIDDEN)
             },
-            500,
+            720,
             tag
         )
     }, [state === PreloaderState.HIDING])

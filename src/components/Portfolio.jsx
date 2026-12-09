@@ -7,6 +7,7 @@ import { useNavigation } from '/src/providers/NavigationProvider.jsx'
 import LayoutImageCache from '/src/components/layout/LayoutImageCache.jsx'
 import LayoutScroll from '/src/components/layout/LayoutScroll.jsx'
 import NavSticky from '/src/components/nav/NavSticky.jsx'
+import SectionRail from '/src/components/nav/SectionRail.jsx'
 
 function Portfolio() {
     const data = useData()
@@ -41,6 +42,7 @@ function Portfolio() {
         <Layout id={'react-portfolio'} backgroundStyle={backgroundStyle}>
             <LayoutImageCache profile={profile} settings={settings} sections={sections} />
             <NavSticky profile={profile} sectionLinks={sectionLinks} />
+            <SectionRail sectionLinks={sectionLinks} />
             <LayoutScroll sections={sections} profile={profile} />
         </Layout>
     )
